@@ -1,0 +1,1864 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Omar Mahmoud Gouda — Flutter Developer (Android) · Interactive CV</title>
+<meta name="description" content="Flutter developer with 4 years of production experience at NTG Clarity — shipped Elme, Aura and Salaty (50K+ downloads) to Google Play. This CV is a working Material You mobile app.">
+<meta name="author" content="Omar Mahmoud Gouda">
+<meta name="robots" content="index,follow">
+<!-- If you host somewhere other than https://goudaomar1.github.io/ update these two lines -->
+<link rel="canonical" href="https://goudaomar1.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Omar Mahmoud Gouda — Flutter Developer (Android)">
+<meta property="og:description" content="4 years of production experience shipping Flutter apps at NTG Clarity: Elme, Aura and Salaty (50K+ downloads). A CV that behaves like a real app.">
+<meta property="og:url" content="https://goudaomar1.github.io/">
+<meta property="og:site_name" content="Omar Mahmoud Gouda — CV">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Omar Mahmoud Gouda — Flutter Developer (Android)">
+<meta name="twitter:description" content="4 years of production experience shipping Flutter apps at NTG Clarity: Elme, Aura and Salaty (50K+ downloads). A CV that behaves like a real app.">
+<meta name="theme-color" id="metaTheme" content="#eef1f6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230A84FF'/%3E%3Ctext x='32' y='44' font-family='Arial,sans-serif' font-size='28' font-weight='800' fill='white' text-anchor='middle'%3EOG%3C/text%3E%3C/svg%3E">
+<script>
+/* Apply the saved theme before first paint so dark-mode users never see a white flash */
+try{var _t=localStorage.getItem("cv_theme");if(_t==="dark"||(!_t||_t==="auto")&&window.matchMedia("(prefers-color-scheme: dark)").matches){document.documentElement.dataset.theme="dark";}}catch(e){}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Omar Mahmoud Gouda","givenName":"Omar","additionalName":"Mahmoud","familyName":"Gouda","jobTitle":"Flutter Developer","description":"Flutter developer with 4 years of production experience at NTG Clarity, building Android apps used by enterprise employees and by 50k+ consumers.","email":"mailto:goudaomar1@gmail.com","telephone":"+201150048765","address":{"@type":"PostalAddress","addressLocality":"Giza","addressCountry":"EG"},"url":"https://github.com/Goudaomar1","sameAs":["https://github.com/Goudaomar1","https://play.google.com/store/apps/details?id=com.ntg.praytimes","https://play.google.com/store/apps/details?id=com.ntg.smart2go","https://play.google.com/store/apps/details?id=sa.elm.elme","https://academy.claude.com/verify/a27341aee003a8275c82f18669bfb53e"],"knowsAbout":["Flutter","Dart","Android","BLoC","Riverpod","Provider","REST API","Dio","Firebase Auth","Automated testing","Angular","TypeScript","CI/CD"],"alumniOf":{"@type":"CollegeOrUniversity","name":"Cairo University"},"worksFor":{"@type":"Organization","name":"NTG Clarity"}}
+</script>
+<style>
+/* ============================================================ 
+   1. TOKENS — re-theme everything in 30 seconds by editing :root
+   ============================================================ */
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none !important}
+:root{
+  color-scheme:light;
+  /* seed → accent (JS live-recomputes these from a picked seed) */
+  --seed:#0A84FF; --seed-rgb:10,132,255;
+  --accent:#0A84FF; --accent-rgb:10,132,255; --on-accent:#ffffff;
+  --accent-strong:#0071e0; --accent-soft:#6db6ff;
+  --accent-shine:#4fa8ff;
+  --accent-text-l:#0463c8; --accent-text-d:#6db6ff;
+  --accent-text:var(--accent-text-l);
+  --grad-a:#0A84FF; --grad-b:#3fa9ff; --grad-c:#7cc6ff;
+  /* surfaces */
+  --bg:#eef1f6; --surface:#ffffff; --surface-2:#f6f8fb; --surface-3:#e9eef5;
+  --glass:rgba(255,255,255,.74); --glass-edge:rgba(15,23,42,.06);
+  --line:rgba(15,23,42,.07); --line-2:rgba(15,23,42,.13);
+  --text:#0a1220; --text-2:rgba(10,18,32,.66); --text-3:rgba(10,18,32,.44);
+  /* recognition callout */
+  --award:#b45309; --award-bg:linear-gradient(135deg,rgba(255,159,10,.16),rgba(255,159,10,.04)); --award-line:rgba(255,159,10,.38); --award-ic:rgba(255,159,10,.22);
+  /* soft shadows tinted by the accent — never pure black */
+  --shadow-1:0 1px 2px rgba(var(--accent-rgb),.07),0 4px 14px rgba(var(--accent-rgb),.06);
+  --shadow-2:0 3px 8px rgba(var(--accent-rgb),.09),0 14px 34px rgba(var(--accent-rgb),.10);
+  --shadow-3:0 10px 26px rgba(var(--accent-rgb),.20),0 28px 70px rgba(var(--accent-rgb),.16);
+  /* motion: entrance spring (overshoot) + movement ease-out-quad-ish */
+  --ease-pop:cubic-bezier(.34,1.56,.64,1);
+  --ease-move:cubic-bezier(.2,.8,.2,1);
+  /* radii system */
+  --r1:12px; --r2:16px; --r3:20px; --r4:24px; --r5:28px; --pill:999px;
+  /* layout */
+  --nav-h:72px; --topbar-h:100px; --fab-b:calc(var(--nav-h) + 14px);
+  --sp-1:4px; --sp-2:8px; --sp-3:12px; --sp-4:16px; --sp-5:20px; --sp-6:24px; --sp-7:32px; --sp-8:40px;
+}
+[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#090d14; --surface:#121a26; --surface-2:#0e151f; --surface-3:#1a2433;
+  --glass:rgba(9,13,20,.66); --glass-edge:rgba(255,255,255,.07);
+  --line:rgba(255,255,255,.075); --line-2:rgba(255,255,255,.15);
+  --text:#eef3fa; --text-2:rgba(238,243,250,.68); --text-3:rgba(238,243,250,.46);
+  --accent-text:var(--accent-text-d);
+  --shadow-1:0 1px 2px rgba(0,0,0,.35),0 4px 14px rgba(0,0,0,.35);
+  --shadow-2:0 3px 8px rgba(0,0,0,.45),0 14px 34px rgba(0,0,0,.5);
+  --shadow-3:0 10px 26px rgba(0,0,0,.55),0 28px 70px rgba(0,0,0,.6);
+  --accent-shine:#5db3ff;
+  --award:#ffb340; --award-bg:linear-gradient(135deg,rgba(255,159,10,.16),rgba(255,159,10,.04)); --award-line:rgba(255,159,10,.34); --award-ic:rgba(255,159,10,.18);
+}
+/* ============================================================
+   2. BASE
+   ============================================================ */
+html,body{height:100%}
+body{
+  font-family:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;
+  background:var(--bg); color:var(--text);
+  -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
+  overflow:hidden; display:flex;
+}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation;user-select:none}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+::selection{background:rgba(var(--accent-rgb),.25)}
+:focus{outline:none}
+:focus-visible{outline:2.5px solid var(--accent);outline-offset:2px;border-radius:10px}
+button:active{transform:scale(.94)}
+button:active{transition:transform .06s}
+.r{position:relative;overflow:hidden}
+.ripple{position:absolute;border-radius:50%;background:var(--accent);opacity:.22;transform:scale(0);animation:ripple .55s var(--ease-move) forwards;pointer-events:none;will-change:transform,opacity}
+@keyframes ripple{to{transform:scale(1);opacity:0}}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.skip{position:fixed;top:8px;left:8px;z-index:999;padding:10px 16px;border-radius:12px;background:var(--accent);color:var(--on-accent);font-weight:700;font-size:13px;transform:translateY(-140%);transition:transform .25s var(--ease-move);overflow:hidden}
+.skip:focus-visible{transform:translateY(0)}
+/* ============================================================
+   3. AMBIENT (desktop backdrop)
+   ============================================================ */
+.ambient{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.ambient .blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.5}
+.ambient .b1{width:46vmax;height:46vmax;left:-14vmax;top:-16vmax;background:radial-gradient(circle,rgba(var(--accent-rgb),.28),transparent 65%)}
+.ambient .b2{width:40vmax;height:40vmax;right:-12vmax;bottom:-14vmax;background:radial-gradient(circle,rgba(var(--accent-rgb),.18),transparent 65%)}
+.ambient .b3{width:26vmax;height:26vmax;left:34%;top:60%;background:radial-gradient(circle,rgba(var(--accent-rgb),.12),transparent 70%)}
+.ambient .grid-glow{position:absolute;inset:0;background:
+  radial-gradient(1200px 500px at 50% -10%,rgba(var(--accent-rgb),.06),transparent 60%),
+  linear-gradient(rgba(var(--accent-rgb),.035) 1px,transparent 1px),
+  linear-gradient(90deg,rgba(var(--accent-rgb),.035) 1px,transparent 1px);
+  background-size:auto,56px 56px,56px 56px;mask-image:radial-gradient(ellipse 70% 60% at 50% 40%,#000 30%,transparent 75%);-webkit-mask-image:radial-gradient(ellipse 70% 60% at 50% 40%,#000 30%,transparent 75%)}
+/* ============================================================
+   4. DESKTOP LAYOUT + DEVICE FRAME
+   ============================================================ */
+.desktop-layout{position:relative;z-index:1;flex:1;display:flex;align-items:center;justify-content:center;min-height:100dvh}
+.device{
+  position:relative;flex:none;width:100vw;height:100dvh;background:var(--bg);overflow:hidden;
+}
+@media (min-width:740px){
+  .device{
+    width:404px;height:min(868px,calc(100dvh - 48px));
+    border-radius:56px;border:10px solid #0b0f16;
+    background:var(--bg);
+    box-shadow:0 0 0 1px rgba(255,255,255,.06),0 40px 110px rgba(4,10,20,.55),0 12px 36px rgba(4,10,20,.4);
+  }
+  .device::before,.device::after{content:'';position:absolute;left:-3px;width:3px;background:linear-gradient(#3a4353,#141a24 40%,#3a4353);z-index:5}
+  .device::before{top:170px;height:96px;border-radius:3px 0 0 3px}
+  .device::after{top:300px;height:150px;border-radius:3px 0 0 3px}
+  .device-island{position:absolute;top:12px;left:50%;transform:translateX(-50%);width:118px;height:30px;border-radius:16px;background:#0b0f16;z-index:6}
+  .device-speaker{position:absolute;top:20px;left:50%;transform:translateX(-50%);width:42px;height:4px;border-radius:2px;background:#2a3240;z-index:7}
+  .device-home{position:absolute;bottom:10px;left:50%;transform:translateX(-50%);width:130px;height:5px;border-radius:3px;background:rgba(255,255,255,.28);z-index:6}
+}
+.device-home{display:none}
+.desktop-side{display:none}
+@media (min-width:1180px){
+  .desktop-layout{gap:clamp(28px,4.5vw,80px);padding:24px clamp(16px,3.5vw,64px)}
+  .desktop-side{display:block;flex:1;max-width:360px}
+  .side-left{text-align:right;order:0}
+  .side-right{order:2}
+  .side-kicker{font-size:12.5px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--accent-text)}
+  .side-name{font-size:clamp(40px,4.6vw,66px);font-weight:900;letter-spacing:-.045em;line-height:.98;margin:14px 0 18px;background:linear-gradient(120deg,var(--text) 30%,var(--accent-text));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
+  .side-tag{font-size:15px;line-height:1.65;color:var(--text-2);max-width:34ch;margin-left:auto}
+  .side-tag b{color:var(--text);font-weight:700}
+  .side-avail{display:inline-flex;align-items:center;gap:9px;margin-top:22px;padding:10px 16px;border-radius:var(--pill);background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow-1);font-size:13.5px;font-weight:600}
+  .side-right .side-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r4);box-shadow:var(--shadow-1);padding:20px 22px}
+  .side-right h3{font-size:13px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--text-3);margin-bottom:14px}
+  .side-right ul li{display:flex;align-items:baseline;gap:10px;font-size:13.5px;color:var(--text-2);line-height:1.5;margin-bottom:9px}
+  .side-right ul li b{color:var(--text);font-weight:700;white-space:nowrap}
+  .side-hint{margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font-size:12.5px;color:var(--text-3);line-height:1.55}
+}
+/* ============================================================
+   5. APP SHELL — topbar, screens, nav, fab, snackbar
+   ============================================================ */
+.app{position:absolute;inset:0;display:flex;flex-direction:column;overflow:hidden;background:var(--bg);opacity:0;transition:opacity .45s var(--ease-move)}
+.app.on{opacity:1}
+.topbar{
+  position:absolute;top:0;left:0;right:0;z-index:30;
+  padding:calc(8px + env(safe-area-inset-top)) 14px 10px;
+  background:linear-gradient(var(--bg) 60%,transparent);
+  transition:background .3s var(--ease-move),box-shadow .3s var(--ease-move),padding .3s var(--ease-move);
+}
+.topbar.scrolled{background:var(--glass);-webkit-backdrop-filter:blur(22px) saturate(1.5);backdrop-filter:blur(22px) saturate(1.5);box-shadow:0 1px 0 var(--glass-edge);padding-top:calc(6px + env(safe-area-inset-top));padding-bottom:8px}
+.topbar-row{display:flex;align-items:center;gap:8px}
+.topbar-titles{flex:1;min-width:0;margin-left:2px}
+#topbarTitle{font-size:27px;font-weight:800;letter-spacing:-.035em;line-height:1.12;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:font-size .32s var(--ease-move)}
+#topbarSub{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--text-3);margin-top:3px;max-height:20px;opacity:1;transition:opacity .25s,max-height .25s;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.topbar.scrolled #topbarTitle{font-size:19.5px}
+.topbar.scrolled #topbarSub{opacity:0;max-height:0;margin-top:0}
+.icon-btn{
+  width:44px;height:44px;border-radius:16px;display:flex;align-items:center;justify-content:center;color:var(--text-2);
+  transition:background .2s var(--ease-move),transform .06s,color .2s;
+}
+.icon-btn:hover{background:var(--surface-3)}
+.icon-btn svg{width:22px;height:22px}
+.icon-btn.tiny{width:36px;height:36px;border-radius:12px}
+.back-btn{transition:opacity .3s var(--ease-move),transform .3s var(--ease-pop),width .3s,margin .3s}
+.back-btn.hidden{opacity:0;width:0;margin:0;padding:0;pointer-events:none;transform:translateX(-8px)}
+.screens{position:relative;flex:1;overflow:hidden;outline:none}
+.screen{
+  position:absolute;inset:0;overflow-y:auto;overflow-x:hidden;display:none;
+  padding:calc(var(--topbar-h) + 4px + env(safe-area-inset-top)) 20px calc(var(--nav-h) + 96px + env(safe-area-inset-bottom));
+  overscroll-behavior:contain;scrollbar-width:none;-webkit-overflow-scrolling:touch;
+}
+.screen::-webkit-scrollbar{display:none}
+.screen.active{display:block}
+.screen.leaving{display:block}
+.screen.anim{will-change:transform,opacity}
+.screen.under{display:block}
+.screen.under.under-pos{transform:translateX(-14%) scale(.985);opacity:.5;transition:transform .35s var(--ease-move),opacity .35s var(--ease-move)}
+@keyframes enterFwd{from{transform:translateX(26%);opacity:.35}to{transform:none;opacity:1}}
+@keyframes exitFwd{from{transform:none;opacity:1}to{transform:translateX(-15%) scale(.985);opacity:.5}}
+@keyframes enterBack{from{transform:translateX(-26%);opacity:.35}to{transform:none;opacity:1}}
+@keyframes exitBack{from{transform:none;opacity:1}to{transform:translateX(28%) scale(.985);opacity:.4}}
+.screen.enterFwd{animation:enterFwd .5s var(--ease-pop) both}
+.screen.exitFwd{animation:exitFwd .42s var(--ease-move) both}
+.screen.enterBack{animation:enterBack .5s var(--ease-pop) both}
+.screen.exitBack{animation:exitBack .42s var(--ease-move) both}
+/* container-transform layer (project card → detail) */
+.ct-layer{position:absolute;z-index:60;background:var(--surface);box-shadow:var(--shadow-3);overflow:hidden;display:flex;align-items:center;justify-content:center;transition:left .44s var(--ease-pop),top .44s var(--ease-pop),width .44s var(--ease-pop),height .44s var(--ease-pop),border-radius .44s var(--ease-pop);pointer-events:none}
+.ct-layer .ct-inner{width:100%;height:100%;display:flex;align-items:center;justify-content:center}
+/* bottom navigation */
+.bottomnav{
+  position:absolute;left:0;right:0;bottom:0;z-index:40;height:calc(var(--nav-h) + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom);
+  display:flex;background:var(--glass);-webkit-backdrop-filter:blur(24px) saturate(1.6);backdrop-filter:blur(24px) saturate(1.6);
+  border-top:1px solid var(--glass-edge);
+}
+.nav-indicator{position:absolute;top:12px;width:54px;height:38px;border-radius:15px;background:rgba(var(--accent-rgb),.14);transition:left .5s var(--ease-pop),opacity .3s;pointer-events:none}
+.nav-item{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;color:var(--text-3);position:relative;z-index:1;transition:color .25s var(--ease-move)}
+.nav-item svg{width:23px;height:23px;transition:transform .3s var(--ease-pop)}
+.nav-item span{font-size:10.5px;font-weight:700;letter-spacing:.02em;transition:color .25s}
+.nav-item.active{color:var(--accent-text)}
+.nav-item.active svg{transform:translateY(-1px)}
+.nav-item.active span{color:var(--accent-text)}
+/* FAB */
+.fab{
+  position:absolute;right:20px;bottom:var(--fab-b);z-index:41;height:56px;display:flex;align-items:center;justify-content:center;gap:10px;overflow:hidden;
+  padding:0 22px;border-radius:18px;color:var(--on-accent);font-weight:700;font-size:15px;letter-spacing:.01em;
+  background:linear-gradient(135deg,var(--accent),var(--accent-strong));
+  box-shadow:var(--shadow-3);
+  transition:width .42s var(--ease-pop),padding .42s var(--ease-pop),gap .42s var(--ease-pop),opacity .3s var(--ease-move),transform .3s var(--ease-move),bottom .3s var(--ease-move);
+}
+.fab svg{width:22px;height:22px;flex:none}
+.fab span{white-space:nowrap;overflow:hidden;transition:opacity .25s,max-width .42s var(--ease-pop),margin .42s}
+.fab.collapsed{width:56px;padding:0;gap:0;border-radius:18px}
+.fab.collapsed span{opacity:0;max-width:0;margin:0}
+.fab.gone{opacity:0;transform:translateY(26px) scale(.85);pointer-events:none}
+/* snackbar */
+.snackbar{
+  position:absolute;left:20px;right:20px;bottom:calc(var(--nav-h) + 16px + env(safe-area-inset-bottom));z-index:70;
+  background:var(--text);color:var(--bg);padding:14px 18px;border-radius:14px;font-size:13.5px;font-weight:600;text-align:center;
+  box-shadow:0 10px 30px rgba(0,0,0,.35);opacity:0;transform:translateY(18px) scale(.96);pointer-events:none;
+  transition:opacity .3s var(--ease-move),transform .42s var(--ease-pop);
+}
+.snackbar.show{opacity:1;transform:none;pointer-events:auto}
+/* bottom sheet — shown when a link can't leave the current frame (sandboxed previews) */
+.sheet{position:absolute;inset:0;z-index:80;display:flex;align-items:flex-end;justify-content:center}
+.sheet-scrim{position:absolute;inset:0;background:rgba(0,0,0,.38);opacity:0;transition:opacity .25s var(--ease-move)}
+.sheet.show .sheet-scrim{opacity:1}
+.sheet-panel{position:relative;width:100%;max-height:78%;overflow-y:auto;background:var(--surface);border-radius:var(--r5) var(--r5) 0 0;padding:10px 20px calc(20px + env(safe-area-inset-bottom));box-shadow:var(--shadow-3);transform:translateY(100%);transition:transform .38s var(--ease-pop);scrollbar-width:none}
+.sheet-panel::-webkit-scrollbar{display:none}
+.sheet.show .sheet-panel{transform:none}
+.sheet-grip{display:block;width:40px;height:4px;border-radius:2px;background:var(--line-2);margin:0 auto 14px}
+.sheet-title{font-size:18px;font-weight:800;letter-spacing:-.02em}
+.sheet-note{font-size:12.5px;color:var(--text-3);font-weight:600;line-height:1.5;margin-top:5px}
+.sheet-rows{margin-top:14px;background:var(--surface-2);border:1px solid var(--line);border-radius:var(--r3);overflow:hidden}
+.sheet-row{display:flex;align-items:center;gap:12px;padding:12px 14px}
+.sheet-row+.sheet-row{border-top:1px solid var(--line)}
+.sheet-row-t{flex:1;min-width:0}
+.sheet-row-t b{display:block;font-size:10.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--text-3)}
+.sheet-row-t span{display:block;font-size:13.5px;font-weight:700;overflow-wrap:anywhere;line-height:1.35;margin-top:3px}
+.sheet-row-a{display:flex;gap:6px;flex:none}
+.sheet-close{margin-top:14px}
+/* ============================================================
+   6. COMPONENTS
+   ============================================================ */
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r4);box-shadow:var(--shadow-1)}
+.card-pad{padding:18px}
+.card-link{transition:box-shadow .3s var(--ease-move),transform .3s var(--ease-move);display:block;text-align:left;width:100%}
+.card-link:hover{box-shadow:var(--shadow-2);transform:translateY(-1.5px)}
+.card-link:active{transform:translateY(0) scale(.98)}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;margin:30px 0 12px}
+.section-head h2{font-size:20px;font-weight:800;letter-spacing:-.02em;line-height:1.15}
+.section-head p{font-size:12.5px;color:var(--text-3);font-weight:600;white-space:nowrap}
+.section-head .more{font-size:12.5px;font-weight:700;color:var(--accent-text);padding:8px 4px;border-radius:8px;display:inline-flex;align-items:center;gap:4px;white-space:nowrap}
+.section-head .more svg{width:14px;height:14px}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:var(--pill);background:var(--surface-3);border:1px solid var(--line);font-size:12.5px;font-weight:600;color:var(--text-2);line-height:1.2}
+.chip.accent{background:rgba(var(--accent-rgb),.12);border-color:rgba(var(--accent-rgb),.2);color:var(--accent-text)}
+.chip svg{width:13px;height:13px}
+.chip-row{display:flex;flex-wrap:wrap;gap:8px}
+.pill-dot{width:8px;height:8px;border-radius:50%;background:#2fd162;flex:none;animation:pulse 2.2s ease-out infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(47,209,98,.5)}70%{box-shadow:0 0 0 9px rgba(47,209,98,0)}100%{box-shadow:0 0 0 0 rgba(47,209,98,0)}}
+.avatar{width:74px;height:74px;border-radius:24px;background:linear-gradient(135deg,var(--grad-a),var(--grad-c));color:var(--on-accent);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:26px;letter-spacing:-.02em;box-shadow:var(--shadow-2);flex:none}
+.avatar.sm{width:46px;height:46px;border-radius:15px;font-size:16px}
+.avatar.lg{width:92px;height:92px;border-radius:28px;font-size:32px}
+.icon-squircle{width:44px;height:44px;border-radius:14px;display:flex;align-items:center;justify-content:center;background:rgba(var(--accent-rgb),.12);color:var(--accent-text);flex:none}
+.icon-squircle svg{width:21px;height:21px}
+.row{display:flex;align-items:center;gap:14px}
+.row-between{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 22px;border-radius:16px;position:relative;overflow:hidden;
+  font-weight:700;font-size:14.5px;letter-spacing:.01em;transition:transform .06s,box-shadow .3s var(--ease-move),background .2s,opacity .2s;
+}
+.btn svg{width:18px;height:18px;flex:none}
+.btn.primary{background:linear-gradient(135deg,var(--accent),var(--accent-strong));color:var(--on-accent);box-shadow:var(--shadow-2)}
+.btn.primary:active{box-shadow:var(--shadow-1)}
+.btn.secondary{background:var(--surface-3);color:var(--text);border:1px solid var(--line)}
+.btn.full{width:100%}
+.btn.sm{padding:10px 16px;border-radius:13px;font-size:13px}
+.stat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:var(--r3);box-shadow:var(--shadow-1);padding:14px 12px;min-width:0}
+.stat b{display:flex;align-items:baseline;font-size:clamp(20px,6vw,25px);font-weight:900;letter-spacing:-.03em;color:var(--accent-text);line-height:1}
+.stat b i{font-style:normal;font-size:.62em;font-weight:800;margin-left:1px}
+.stat span{display:block;font-size:10.5px;font-weight:600;color:var(--text-3);line-height:1.35;margin-top:5px}
+/* reveal-on-scroll (stagger handled inline per child) */
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .55s var(--ease-move),transform .55s var(--ease-pop)}
+.reveal.in{opacity:1;transform:none}
+/* project cards — an <article> (NOT a <button>) so the store <a> inside stays valid + clickable */
+.pcard{position:relative;display:block;width:100%;text-align:left;margin-bottom:16px;cursor:pointer;transition:box-shadow .3s var(--ease-move),transform .3s var(--ease-move)}
+.pcard:hover{box-shadow:var(--shadow-2);transform:translateY(-1.5px)}
+.pcard:active{transform:translateY(0) scale(.985)}
+.pcard:focus-within{box-shadow:var(--shadow-2)}
+.pcard .art{height:132px;position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:16px 18px;border-radius:var(--r4) var(--r4) 0 0;background:linear-gradient(135deg,var(--grad-a),var(--grad-c))}
+.pcard .art .kick{position:absolute;top:15px;left:18px;right:110px;z-index:2;font-size:10.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.92);line-height:1.3}
+.pcard .art .glyph{position:absolute;top:-24px;right:-6px;font-size:150px;font-weight:900;letter-spacing:-.06em;color:rgba(255,255,255,.16);line-height:1;pointer-events:none;user-select:none}
+.pcard .art .badge{position:relative;z-index:2}
+.pcard .body{padding:15px 18px 17px;border-top:1px solid var(--line)}
+.pcard .body h3{font-size:17px;font-weight:800;letter-spacing:-.015em;color:var(--text);display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.pcard .body h3 small{font-size:11.5px;font-weight:700;color:var(--text-3);letter-spacing:0}
+.pcard .body .one{font-size:12.5px;color:var(--text-2);font-weight:600;margin-top:5px;display:flex;align-items:flex-start;gap:7px;line-height:1.45}
+.pcard .body .one svg{width:15px;height:15px;flex:none;margin-top:2px;color:var(--accent-text)}
+.pcard .foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:12px}
+.pcard .foot .res{font-size:12.5px;font-weight:800;color:var(--accent-text);white-space:nowrap}
+.pcard .foot .open{display:inline-flex;align-items:center;gap:4px;font-size:12.5px;font-weight:700;color:var(--text-2);padding:6px 8px;margin:-6px -8px;border-radius:8px;white-space:nowrap}
+.pcard .foot .open svg{width:15px;height:15px;transition:transform .25s var(--ease-move)}
+.pcard:hover .foot .open svg{transform:translateX(3px)}
+/* compact project row */
+.prow{display:flex;align-items:center;gap:14px;padding:12px;width:100%;text-align:left}
+.prow-art{width:60px;height:60px;border-radius:17px;flex:none;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:24px;color:rgba(255,255,255,.92);box-shadow:var(--shadow-1)}
+.prow-info{flex:1;min-width:0}
+.prow-info b{display:block;font-size:14.5px;font-weight:800;letter-spacing:-.01em}
+.prow-info span{display:block;font-size:11.5px;color:var(--text-3);font-weight:600;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.prow-info em{display:block;font-style:normal;font-size:11.5px;font-weight:800;color:var(--accent-text);margin-top:4px}
+.prow .go,.crow .go,.cert .go{color:var(--text-3);flex:none;display:flex}
+.prow .go svg,.crow .go svg,.cert .go svg{width:16px;height:16px}
+.prow.mini{padding:9px 10px;border-radius:14px}
+.prow.mini:hover{background:var(--surface-2)}
+.prow.mini .prow-art{width:44px;height:44px;border-radius:13px;font-size:18px}
+.prow.mini .prow-info b{font-size:13.5px}
+.prow.mini .prow-info span{font-size:11px}
+.prow.mini .prow-info em{font-size:11px;margin-top:2px}
+/* store badges */
+.badge{display:inline-flex;align-items:center;gap:9px;border-radius:12px;padding:7px 13px;color:#fff;font-size:10.5px;line-height:1.15;box-shadow:0 4px 14px rgba(0,0,0,.3);position:relative;overflow:hidden}
+.badge.dark{background:#0c1118;border:1px solid rgba(255,255,255,.14)}
+.badge.outline{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.45);box-shadow:none;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.badge small{display:block;opacity:.72;font-size:8.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.badge b{font-size:12.5px;font-weight:700;letter-spacing:.01em;white-space:nowrap}
+.badge svg{width:20px;height:20px;flex:none}
+/* timeline */
+.timeline{position:relative;padding-left:28px}
+.timeline::before{content:'';position:absolute;left:9px;top:8px;bottom:8px;width:2px;border-radius:2px;background:linear-gradient(var(--accent) 10%,rgba(var(--accent-rgb),.25) 60%,transparent)}
+.tl-item{position:relative;margin-bottom:20px}
+.tl-node{position:absolute;left:-25px;top:8px;width:14px;height:14px;border-radius:50%;background:var(--surface);border:3.5px solid var(--accent);box-shadow:0 0 0 4px rgba(var(--accent-rgb),.14)}
+.tl-card{padding:16px 18px}
+.tl-card .role{font-size:15.5px;font-weight:800;letter-spacing:-.01em}
+.tl-card .co{font-size:12.5px;color:var(--accent-text);font-weight:700;margin-top:2px}
+.tl-card .meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px;font-size:11.5px;font-weight:600;color:var(--text-3)}
+.tl-card .sum{font-size:13px;line-height:1.55;color:var(--text-2);margin-top:11px}
+.tl-card ul{margin-top:11px}
+.tl-card li{position:relative;padding-left:16px;font-size:13.5px;line-height:1.55;color:var(--text-2);margin-bottom:7px}
+.tl-card li::before{content:'';position:absolute;left:2px;top:8px;width:5px;height:5px;border-radius:50%;background:var(--accent)}
+.tl-card li a,.p-sec a.inline{color:var(--accent-text);font-weight:700;text-decoration:underline;text-underline-offset:2px;text-decoration-thickness:1px}
+.tl-apps{margin-top:14px;padding-top:12px;border-top:1px dashed var(--line)}
+.tl-apps-h{font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--text-3);margin-bottom:6px}
+/* contact rows */
+.crow{display:flex;align-items:center;gap:13px;padding:13px 16px}
+.crow+.crow{border-top:1px solid var(--line)}
+.crow .info{flex:1;min-width:0}
+.crow .info b{display:block;font-size:14.5px;font-weight:700;line-height:1.3}
+.crow .info b.clip{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.crow .info b.wrap{white-space:normal;overflow-wrap:anywhere}
+.crow .info span{font-size:11.5px;color:var(--text-3);font-weight:600;line-height:1.4}
+.crow .act{display:flex;gap:6px;flex:none}
+.mini-btn{width:38px;height:38px;border-radius:13px;display:flex;align-items:center;justify-content:center;color:var(--text-2);background:var(--surface-3);transition:background .2s,color .2s,transform .06s}
+.mini-btn:hover{color:var(--accent-text);background:rgba(var(--accent-rgb),.12)}
+.mini-btn svg{width:17px;height:17px}
+/* ============================================================
+   7. SCREEN-SPECIFIC
+   ============================================================ */
+.hero{margin-top:10px}
+.hero .greet{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:var(--pill);background:rgba(var(--accent-rgb),.1);color:var(--accent-text);font-size:12px;font-weight:700}
+.hero .greet svg{width:15px;height:15px}
+.hero h1{font-size:clamp(36px,10vw,46px);font-weight:900;letter-spacing:-.045em;line-height:1.02;margin:16px 0 8px;text-wrap:balance}
+.hero h1 .hl{color:var(--accent-text)}
+.hero .role{display:flex;align-items:center;gap:9px;font-size:15.5px;font-weight:700;color:var(--text-2);flex-wrap:wrap}
+.hero .role .pill-dot{width:7px;height:7px}
+.hero .tag{margin-top:14px;font-size:15px;line-height:1.6;color:var(--text-2);max-width:34ch}
+.hero .chips{margin-top:18px;display:flex;flex-wrap:wrap;gap:8px}
+.stat-grid.hero-stats{margin-top:22px}
+.quick{display:flex;align-items:center;gap:14px;padding:15px 16px}
+.quick .t b{font-size:14.5px;font-weight:800;display:block}
+.quick .t span{font-size:12px;color:var(--text-3);font-weight:600;display:block;margin-top:1px}
+.quick .t{flex:1;min-width:0}
+.quick .go{margin-left:auto;color:var(--text-3);display:flex}
+.quick .go svg{width:17px;height:17px;transition:transform .25s var(--ease-move)}
+.quick:active .go svg{transform:translateX(3px)}
+.quick+.quick{border-top:1px solid var(--line)}
+/* seed picker */
+.seed-head{display:flex;align-items:center;justify-content:space-between}
+.seed-head h3{font-size:15px;font-weight:800}
+.seed-sub{font-size:12px;color:var(--text-3);font-weight:600;margin-top:2px}
+.seed-swatches{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
+.swatch{width:34px;height:34px;border-radius:12px;border:2px solid transparent;position:relative;overflow:hidden;transition:transform .2s var(--ease-pop),border-color .2s,box-shadow .2s;box-shadow:var(--shadow-1)}
+.swatch:hover{transform:scale(1.12)}
+.swatch.on{border-color:var(--text);transform:scale(1.08);box-shadow:0 0 0 2px var(--surface),0 0 0 4px rgba(var(--accent-rgb),.5)}
+.seed-custom{display:flex;align-items:center;gap:8px;margin-top:14px;padding:9px 13px;border-radius:12px;background:var(--surface-3);font-size:12.5px;font-weight:700;color:var(--text-2);width:fit-content;cursor:pointer}
+.seed-custom .dot2{width:18px;height:18px;border-radius:6px;background:var(--accent)}
+.seed-custom input{position:absolute;inset:0;opacity:0;cursor:pointer}
+/* skill groups */
+.skill-group{margin-bottom:14px}
+.skill-group .sg-head{display:flex;align-items:flex-start;gap:14px}
+.skill-group .sg-head h3{font-size:16px;font-weight:800;letter-spacing:-.01em}
+.skill-group .sg-head p{font-size:12px;color:var(--text-3);font-weight:600;margin-top:2px;line-height:1.4}
+.skill-group .chip-row{margin-top:14px}
+.phi li{display:flex;align-items:flex-start;gap:10px;font-size:13.5px;line-height:1.55;color:var(--text-2);padding:10px 0}
+.phi li+li{border-top:1px dashed var(--line)}
+.phi li:first-child{padding-top:2px}
+.phi li:last-child{padding-bottom:2px}
+.phi li svg{width:17px;height:17px;flex:none;color:var(--accent-text);margin-top:2px}
+/* project detail */
+.p-hero{border-radius:var(--r5);padding:22px 20px;color:var(--on-accent);position:relative;overflow:hidden;box-shadow:var(--shadow-2);background:linear-gradient(135deg,var(--grad-a),var(--grad-c))}
+.p-hero .glyph{position:absolute;top:-18px;right:-8px;font-size:150px;font-weight:900;letter-spacing:-.06em;color:rgba(255,255,255,.13);line-height:1;pointer-events:none;user-select:none}
+.p-hero .kick{font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;opacity:.9;position:relative}
+.p-hero h2{font-size:25px;font-weight:900;letter-spacing:-.03em;margin-top:6px;line-height:1.1;position:relative}
+.p-hero .one{font-size:13px;font-weight:600;margin-top:8px;opacity:.94;display:flex;align-items:flex-start;gap:7px;line-height:1.45;position:relative}
+.p-hero .one svg{width:15px;height:15px;flex:none;margin-top:2px}
+.p-hero .client{font-size:11.5px;font-weight:700;margin-top:6px;opacity:.8;position:relative}
+.p-hero .badges{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap;position:relative}
+.p-sec{margin-top:22px}
+.p-sec h3{font-size:13px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--text-3);margin-bottom:8px;display:flex;align-items:center;gap:8px}
+.p-sec h3 svg{width:16px;height:16px;color:var(--accent-text)}
+.p-sec p{font-size:14.5px;line-height:1.66;color:var(--text-2)}
+.p-sec ul.hl li{position:relative;padding-left:18px;font-size:14px;line-height:1.6;color:var(--text-2);margin-bottom:8px}
+.p-sec ul.hl li:last-child{margin-bottom:0}
+.p-sec ul.hl li::before{content:'';position:absolute;left:2px;top:9px;width:6px;height:6px;border-radius:50%;background:var(--accent)}
+.p-result{background:linear-gradient(135deg,rgba(var(--accent-rgb),.14),rgba(var(--accent-rgb),.05));border:1px solid rgba(var(--accent-rgb),.22);border-radius:var(--r3);padding:18px;text-align:center}
+.p-result b{font-size:30px;font-weight:900;letter-spacing:-.03em;color:var(--accent-text);display:block;line-height:1.1}
+.p-result span{font-size:12.5px;font-weight:600;color:var(--text-2);display:block;margin-top:4px;line-height:1.45}
+.p-award{display:flex;align-items:flex-start;gap:12px;background:var(--award-bg);border:1px solid var(--award-line);border-radius:var(--r3);padding:14px 16px}
+.p-award .ic{width:38px;height:38px;border-radius:12px;background:var(--award-ic);color:var(--award);display:flex;align-items:center;justify-content:center;flex:none}
+.p-award .ic svg{width:19px;height:19px}
+.p-award b{display:block;font-size:13.5px;font-weight:800}
+.p-award span{display:block;font-size:12.5px;color:var(--text-2);margin-top:2px;line-height:1.5}
+/* about */
+.about-grid{margin-top:18px}
+.about-quote{font-size:15px;line-height:1.7;color:var(--text-2)}
+.about-quote b{color:var(--text);font-weight:700}
+/* education */
+.edu-card .edu-row{display:flex;gap:14px;padding:16px}
+.edu-row{display:flex;gap:14px;padding:16px}
+.edu-row+.edu-row{border-top:1px solid var(--line)}
+.edu-row .icon-squircle{width:40px;height:40px;border-radius:13px}
+.edu-row .e{flex:1;min-width:0}
+.edu-row .e b{font-size:14.5px;font-weight:800;display:block}
+.edu-row .e span{font-size:12px;color:var(--text-3);font-weight:600;display:block;margin-top:2px}
+.edu-row .e p{font-size:12.5px;color:var(--text-2);line-height:1.5;margin-top:5px}
+.cert{display:flex;align-items:center;gap:13px;padding:14px 16px;color:inherit}
+.cert+.cert{border-top:1px solid var(--line)}
+.cert .ic{width:42px;height:42px;border-radius:13px;background:var(--surface-3);display:flex;align-items:center;justify-content:center;color:var(--accent-text);flex:none}
+.cert .ic svg{width:20px;height:20px}
+.cert .e{flex:1;min-width:0}
+.cert b{font-size:14px;font-weight:800;display:block}
+.cert span{font-size:11.5px;color:var(--text-3);font-weight:600;display:block;margin-top:2px}
+/* availability card */
+.avail-card{display:flex;align-items:center;gap:13px;padding:16px 18px;border-radius:var(--r3);background:linear-gradient(135deg,rgba(47,209,98,.12),rgba(47,209,98,.04));border:1px solid rgba(47,209,98,.3)}
+.avail-card .a b{font-size:14.5px;font-weight:800;display:block}
+.avail-card .a span{font-size:12px;color:var(--text-2);font-weight:600;display:block;margin-top:2px;line-height:1.4}
+/* ============================================================
+   8. SPLASH
+   ============================================================ */
+#splash{position:fixed;inset:0;z-index:300;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;background:var(--bg);transition:opacity .5s var(--ease-move),transform .5s var(--ease-move),filter .5s var(--ease-move)}
+#splash.out{opacity:0;transform:scale(1.04);filter:blur(10px);pointer-events:none}
+#splashLogo{width:120px;height:120px;overflow:visible}
+#splashLogo .draw{fill:none;stroke:var(--accent);stroke-width:6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:100;stroke-dashoffset:100;animation:draw .8s var(--ease-move) forwards}
+#splashLogo .draw.rx{stroke-width:5}
+#splashLogo .draw.d1{animation-delay:.15s}
+#splashLogo .draw.d2{animation-delay:.42s}
+@keyframes draw{to{stroke-dashoffset:0}}
+.splash-name{font-size:22px;font-weight:900;letter-spacing:-.03em;margin-top:22px;opacity:0;animation:fadeUp .55s var(--ease-pop) .62s forwards;text-align:center;padding:0 24px}
+.splash-sub{font-size:11.5px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--text-3);margin-top:8px;opacity:0;animation:fadeUp .55s var(--ease-pop) .78s forwards;text-align:center;padding:0 24px}
+@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+/* ============================================================
+   9. COMMAND PALETTE
+   ============================================================ */
+.palette{position:fixed;inset:0;z-index:200;display:flex;align-items:flex-start;justify-content:center;padding:14vh 16px 16px}
+.palette-backdrop{position:absolute;inset:0;background:rgba(0,0,0,.35);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);animation:fadeIn .2s var(--ease-move) both}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+.palette-panel{position:relative;width:min(560px,100%);background:var(--surface);border:1px solid var(--line);border-radius:var(--r4);box-shadow:var(--shadow-3);overflow:hidden;animation:popIn .32s var(--ease-pop) both}
+@keyframes popIn{from{opacity:0;transform:translateY(-14px) scale(.97)}to{opacity:1;transform:none}}
+.palette-input-row{display:flex;align-items:center;gap:12px;padding:16px 18px;border-bottom:1px solid var(--line)}
+.palette-input-row svg{width:20px;height:20px;color:var(--text-3);flex:none}
+.palette-input-row input{flex:1;min-width:0;border:0;background:none;font:inherit;font-size:15.5px;font-weight:600;color:var(--text);outline:none}
+.palette-input-row kbd{font:inherit;font-size:10.5px;font-weight:700;color:var(--text-3);background:var(--surface-3);border:1px solid var(--line);border-radius:6px;padding:3px 7px}
+.palette-list{max-height:min(52vh,380px);overflow-y:auto;padding:8px;scrollbar-width:thin}
+.palette-item{display:flex;align-items:center;gap:12px;width:100%;padding:11px 12px;border-radius:13px;text-align:left;transition:background .15s}
+.palette-item .ic{width:36px;height:36px;border-radius:11px;background:var(--surface-3);display:flex;align-items:center;justify-content:center;color:var(--text-2);flex:none}
+.palette-item .ic svg{width:17px;height:17px}
+.palette-item b{font-size:14px;font-weight:700;display:block}
+.palette-item span{font-size:11.5px;color:var(--text-3);font-weight:600;display:block}
+.palette-item .hint{margin-left:auto;font-size:11px;font-weight:700;color:var(--text-3);background:var(--surface-3);border-radius:7px;padding:3px 8px;flex:none}
+.palette-item.hover,.palette-item[aria-selected="true"]{background:rgba(var(--accent-rgb),.12)}
+.palette-item.hover .ic,.palette-item[aria-selected="true"] .ic{background:var(--accent);color:var(--on-accent)}
+.palette-empty{padding:22px;text-align:center;font-size:13px;color:var(--text-3);font-weight:600}
+/* ============================================================
+   10. THEME CROSSFADE OVERLAY
+   ============================================================ */
+#themeOverlay{position:fixed;inset:0;z-index:290;background:var(--bg);opacity:0;pointer-events:none;transition:opacity .2s var(--ease-move)}
+#themeOverlay.on{opacity:1;pointer-events:auto}
+/* ============================================================
+   11. REDUCED MOTION
+   ============================================================ */
+@media (prefers-reduced-motion:reduce){
+  *{animation-duration:.001s !important;animation-delay:0s !important;transition-duration:.001s !important;transition-delay:0s !important}
+  .reveal{opacity:1;transform:none}
+  .ripple{display:none}
+}
+/* ============================================================
+   12. PRINT — recruiter-ready A4 sheet (mirrors the PDF résumé)
+   @page margin 0 ⇒ browsers drop their own date/URL/page header+footer;
+   margins come from the .ps-page boxes instead, so every page is framed
+   identically and page breaks land where we choose.
+   ============================================================ */
+.print-sheet{display:none}
+@media print{
+  @page{size:A4;margin:0}
+  html,body{height:auto !important;overflow:visible !important;background:#fff !important;display:block !important;margin:0 !important;padding:0 !important}
+  body{color:#0b1220}
+  .ambient,.desktop-layout,.palette,#themeOverlay,#splash,.skip,#atsText,.sheet,noscript{display:none !important}
+  .print-sheet{display:block;font-family:'Inter',system-ui,Arial,sans-serif;color:#0b1220;font-size:10pt;line-height:1.38}
+  .ps-page{position:relative;box-sizing:border-box;width:210mm;min-height:296mm;padding:13mm 15mm 20mm;background:#fff;page-break-after:always;break-after:page}
+  .ps-page:last-child{page-break-after:auto;break-after:auto}
+  .ps-head{border-bottom:1.5pt solid #0A84FF;padding-bottom:6pt}
+  .print-sheet h1{font-size:20pt;font-weight:900;letter-spacing:-.02em;margin:0 0 1pt;text-transform:uppercase;line-height:1.1}
+  .print-sheet .ps-title{font-size:11.5pt;font-weight:700;color:#0A84FF;margin:0}
+  .print-sheet .ps-contact{font-size:9.5pt;color:#333;line-height:1.5;margin:3pt 0 0}
+  .ps-sec{margin-top:9pt}
+  .ps-sec h2{font-size:10pt;font-weight:800;text-transform:uppercase;letter-spacing:.12em;color:#0A84FF;border-bottom:1pt solid #0A84FF;padding-bottom:2pt;margin:0 0 6pt}
+  .ps-sec > p{font-size:10pt;color:#222;line-height:1.42}
+  .ps-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 16pt}
+  .ps-item{margin-bottom:6pt}
+  .ps-item > b{font-size:10.5pt}
+  .ps-meta{font-size:9pt;color:#555;font-weight:600}
+  .ps-item p{font-size:9.5pt;color:#333;margin-top:2pt;line-height:1.4}
+  ul.ps-bullets{list-style:disc;margin:2pt 0 0 12pt;padding:0}
+  ul.ps-bullets li{margin-bottom:1.5pt;font-size:9.5pt;color:#222;line-height:1.38}
+  .ps-app{margin:4pt 0 5pt 8pt;padding:5pt 8pt;border-left:2pt solid #0A84FF;break-inside:avoid;page-break-inside:avoid}
+  .ps-app > b{font-size:10pt}
+  .ps-url{font-size:8.5pt;color:#0A84FF;font-weight:600;word-break:break-all}
+  .ps-skills{font-size:9pt;color:#222;margin-bottom:2.5pt;line-height:1.36}
+  .ps-skills b{color:#0b1220}
+  .ps-cert{break-inside:avoid;page-break-inside:avoid}
+  .ps-cert b{font-size:10pt}
+  .ps-foot{position:absolute;left:15mm;right:15mm;bottom:9mm;display:flex;justify-content:space-between;font-size:8pt;color:#777;font-weight:600}
+  .print-sheet a{color:inherit;text-decoration:none}
+}
+/* ============================================================
+   13. WIDTH SAFETY — never a horizontal scrollbar
+   ============================================================ */
+@media (max-width:359px){
+  .screen{padding-left:14px;padding-right:14px}
+  .stat-grid{gap:7px}
+  .stat{padding:12px 9px}
+  .stat b{font-size:19px}
+  .stat span{font-size:9.5px}
+  .hero h1{font-size:32px}
+  .hero .tag{font-size:14px}
+  .fab{right:14px}
+  .pcard .art{height:122px}
+  .pcard .art .glyph{font-size:130px}
+  .p-hero h2{font-size:22px}
+  .p-result b{font-size:26px}
+  .badge{padding:6px 10px}
+  .tl-card,.card-pad{padding:14px}
+  .timeline{padding-left:24px}
+  .tl-node{left:-21px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#screens">Skip to content</a>
+
+<!-- Splash screen — the logo draws itself once, then dissolves -->
+<div id="splash" aria-hidden="true">
+  <svg id="splashLogo" viewBox="0 0 120 120">
+    <rect class="draw rx" x="7" y="7" width="106" height="106" rx="30" pathLength="100"/>
+    <circle class="draw d1" cx="44" cy="60" r="20" pathLength="100"/>
+    <path class="draw d2" d="M98 54 A19 19 0 1 0 100 68 L84 68" pathLength="100"/>
+  </svg>
+  <p class="splash-name">Omar Mahmoud Gouda</p>
+  <p class="splash-sub">Flutter Developer · Android</p>
+</div>
+
+<!-- Desktop ambient backdrop -->
+<div class="ambient" aria-hidden="true"><i class="blob b1"></i><i class="blob b2"></i><i class="blob b3"></i><i class="grid-glow"></i></div>
+
+<div class="desktop-layout">
+  <!-- Side content only appears on wide screens; informational only, no duplicated actions -->
+  <aside class="desktop-side side-left" aria-label="Intro">
+    <p class="side-kicker">Flutter Developer · Android</p>
+    <h2 class="side-name">Omar<br>Mahmoud<br>Gouda</h2>
+    <p class="side-tag">This CV is a working Material You app — browse the tabs, press <b>⌘K</b> for the command palette, and swipe from the left edge to go back.</p>
+    <div class="side-avail"><span class="pill-dot"></span><span>Giza, Egypt · open to remote</span></div>
+  </aside>
+
+  <!-- The device frame that holds the app -->
+  <div class="device" id="device">
+    <div class="device-island" aria-hidden="true"></div>
+    <div class="device-speaker" aria-hidden="true"></div>
+
+    <div class="app" id="app">
+      <!-- Collapsing large top app bar -->
+      <header class="topbar" id="topbar">
+        <div class="topbar-row">
+          <button class="icon-btn back-btn r hidden" id="backBtn" aria-label="Go back"></button>
+          <div class="topbar-titles">
+            <h1 id="topbarTitle">Portfolio</h1>
+            <p id="topbarSub">Omar Mahmoud Gouda</p>
+          </div>
+          <button class="icon-btn r" id="soundBtn" aria-label="Toggle click sound" title="Toggle click sound"></button>
+          <button class="icon-btn r" id="themeBtn" aria-label="Toggle dark mode" title="Toggle dark mode"></button>
+        </div>
+      </header>
+
+      <!-- Screens are rendered here by JS from the CV config -->
+      <main class="screens" id="screens" tabindex="-1" aria-label="App content"></main>
+
+      <!-- Extended FAB: collapses to an icon on scroll, hidden on Contact -->
+      <button class="fab" id="fab" aria-label="Hire me — open contact"></button>
+
+      <!-- Bottom navigation -->
+      <nav class="bottomnav" id="bottomnav" aria-label="Primary"></nav>
+
+      <div class="snackbar" id="snackbar" role="status" aria-live="polite"></div>
+
+      <!-- Bottom sheet: appears only when an external link / mailto / download is blocked by the embedding frame -->
+      <div class="sheet" id="linkSheet" hidden>
+        <div class="sheet-scrim" data-sheet-close></div>
+        <div class="sheet-panel" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+          <span class="sheet-grip" aria-hidden="true"></span>
+          <h3 class="sheet-title" id="sheetTitle">Open link</h3>
+          <p class="sheet-note" id="sheetNote"></p>
+          <div class="sheet-rows" id="sheetRows"></div>
+          <button class="btn secondary full r sheet-close" data-sheet-close>Close</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="device-home" aria-hidden="true"></div>
+  </div>
+
+  <aside class="desktop-side side-right" aria-label="Shortcuts">
+    <div class="side-card">
+      <h3>Using this app</h3>
+      <ul>
+        <li><b>⌘K / Ctrl K</b><span>open the command palette</span></li>
+        <li><b>← swipe</b><span>from the left edge to go back</span></li>
+        <li><b>Browser back</b><span>pops every screen</span></li>
+        <li><b>⌘P / Ctrl P</b><span>print a recruiter-ready A4 sheet</span></li>
+        <li><b>Dark toggle</b><span>top-right, system-aware</span></li>
+      </ul>
+      <p class="side-hint">Open this page on your phone and add it to the home screen for the full effect. Every link on the app cards goes to the real Google Play listing.</p>
+    </div>
+  </aside>
+</div>
+
+<!-- ATS-safe plain-text résumé (kept in sync with the CV config at boot) -->
+<div class="sr-only" id="atsText" aria-hidden="true"></div>
+
+<!-- Recruiter-ready print sheet -->
+<div class="print-sheet" id="printSheet"></div>
+
+<!-- Plain fallback for clients that never run JavaScript -->
+<noscript>
+<div style="max-width:760px;margin:40px auto;padding:0 20px;font-family:system-ui,Arial,sans-serif;line-height:1.55;color:#0b1220">
+<h1 style="margin:0 0 4px;font-size:28px">Omar Mahmoud Gouda</h1>
+<p style="margin:0 0 18px;color:#0A84FF;font-weight:700">Flutter Developer | Android — Giza, Egypt · +20 115 004 8765 · goudaomar1@gmail.com · github.com/Goudaomar1</p>
+<p>Flutter developer with 4 years of production experience at NTG Clarity, building Android apps used by enterprise employees and by 50k+ consumers. I own features end to end — UI, state management, API integration, tests and release builds.</p>
+<h2 style="font-size:16px;margin:18px 0 6px">Experience</h2>
+<p><b>Flutter Developer — NTG Clarity, Cairo (2023 – Present)</b></p>
+<ul style="margin:0 0 8px 18px">
+<li><b>Elme — Employee Services Platform</b> (ELM Company, Saudi Arabia, ~500 internal users) · <a href="https://play.google.com/store/apps/details?id=sa.elm.elme">Google Play</a> — leave, attendance, benefits, expenses and assets in Arabic and English; full end-to-end ownership, formal Certificate of Thanks from the client.</li>
+<li><b>Aura (formerly NTG Apps)</b> (~1k+ internal users) · <a href="https://play.google.com/store/apps/details?id=com.ntg.smart2go">Google Play</a> — secure enterprise access with role-based access control, approvals, dashboards, push notifications; English, French, German and Arabic.</li>
+<li><b>Salaty — Muslim Companion App</b> (50K+ downloads) · <a href="https://play.google.com/store/apps/details?id=com.ntg.praytimes">Google Play</a> — prayer times, Qur'an with AI recitation check (Zipformer speech-to-text) and AI-assisted tajweed, azkar, Qibla; Worship Tracker.</li>
+<li>Flutter + BLoC / Riverpod / Provider, REST with Dio and HTTP, Firebase Auth, GPS, biometric login, push notifications; automated tests for every feature; Android release builds.</li>
+</ul>
+<p><b>Front-End Developer — Freelance, Remote (2022 – 2023)</b></p>
+<ul style="margin:0 0 8px 18px"><li>Responsive web interfaces with Angular, TypeScript, HTML, CSS and JavaScript. Sample: <a href="https://github.com/Goudaomar1/Omar-user--market">Omar-user--market</a>.</li></ul>
+<h2 style="font-size:16px;margin:18px 0 6px">Skills</h2>
+<p>Flutter · Dart · TypeScript · JavaScript · Angular · Git · CI/CD · AI-assisted development · Postman · REST · CRUD · Android. State: BLoC / Cubit, Riverpod, Provider, setState, MVVM. Data: REST, Dio, HTTP, SharedPreferences, Firebase Auth. Device: GPS, biometric login, push notifications. Quality: automated testing, memory-leak and crash debugging, code review.</p>
+<h2 style="font-size:16px;margin:18px 0 6px">Education &amp; Certifications</h2>
+<p>AI Fluency: Framework and Foundations — Anthropic (Claude Academy), June 2026 (<a href="https://academy.claude.com/verify/a27341aee003a8275c82f18669bfb53e">verify badge</a>) · CS50: Introduction to Computer Science — Harvard · Flutter &amp; Dart — The Complete Guide · Bachelor of Laws — Cairo University · English C1 · ICDL Certification.</p>
+<p style="margin-top:18px"><a href="Omar_Mahmoud_Gouda_Flutter_Developer_CV.pdf">Download the PDF résumé</a></p>
+</div>
+</noscript>
+
+<!-- Command palette -->
+<div class="palette" id="palette" role="dialog" aria-modal="true" aria-label="Command palette" hidden>
+  <div class="palette-backdrop" data-close></div>
+  <div class="palette-panel">
+    <div class="palette-input-row">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="paletteInput" placeholder="Jump to anything…" autocomplete="off" spellcheck="false" aria-label="Search">
+      <kbd>ESC</kbd>
+    </div>
+    <ul class="palette-list" id="paletteList" role="listbox"></ul>
+  </div>
+</div>
+
+<div id="themeOverlay" aria-hidden="true"></div>
+
+<script>
+
+/* ============================================================
+   OMAR MAHMOUD GOUDA — MOBILE-APP CV
+   All content lives in the CV object below. Edit it, and every
+   screen, the print résumé and the ATS text update themselves.
+   ============================================================ */
+"use strict";
+
+const CV = {
+  name: "Omar Mahmoud Gouda",
+  firstName: "Omar",
+  middleName: "Mahmoud",
+  lastName: "Gouda",
+  shortName: "Omar Gouda",
+  initials: "OG",
+  title: "Flutter Developer",
+  platform: "Android",
+  years: 4,
+  pdf: "Omar_Mahmoud_Gouda_Flutter_Developer_CV.pdf",
+  tagline: "I build Flutter apps that ship — from the first widget to a Play Store release, used by enterprise employees and 50k+ consumers.",
+  location: "Giza, Egypt",
+  availability: "Giza, Egypt · open to remote · freelance and full-time",
+  phone: "+20 115 004 8765",
+  phoneRaw: "+201150048765",
+  email: "goudaomar1@gmail.com",
+  links: {
+    github: "https://github.com/Goudaomar1",
+    badge: "https://academy.claude.com/verify/a27341aee003a8275c82f18669bfb53e"
+  },
+  profile: "Flutter developer with 4 years of production experience at NTG Clarity, building Android apps used by enterprise employees and by 50k+ consumers. I own features end to end — UI, state management, API integration, tests and release builds — and every feature I deliver ships with automated tests, even when nobody asks for them.",
+  profileHL: ["4 years of production experience", "50k+ consumers", "automated tests"],
+  topSkills: ["Flutter", "Dart", "Android", "TypeScript", "JavaScript", "Angular", "REST API", "Dio", "Firebase Auth", "Git", "CI/CD", "Postman", "AI-assisted development"],
+  stats: [
+    { v: 4,     pre: "", suf: "+", label: "Years shipping production apps" },
+    { v: 50000, pre: "", suf: "+", label: "Google Play downloads · Salaty" },
+    { v: 3,     pre: "", suf: "",  label: "Apps live on Google Play" }
+  ],
+  skills: [
+    { group: "State & architecture", icon: "compass", blurb: "Choosing the pattern that fits the feature",
+      items: ["BLoC / Cubit", "Riverpod", "Provider", "setState", "MVVM"] },
+    { group: "APIs & data", icon: "route", blurb: "REST integration, local persistence and auth",
+      items: ["REST API integration", "CRUD", "JSON", "Dio", "HTTP", "Postman", "SharedPreferences", "Firebase Auth"] },
+    { group: "Device features", icon: "phone", blurb: "Native capabilities wired into Flutter",
+      items: ["GPS", "Biometric login", "Push notifications"] },
+    { group: "Quality", icon: "bug", blurb: "How I keep production stable",
+      items: ["Automated testing", "Memory-leak & crash debugging", "Code review"] },
+    { group: "Web", icon: "globe", blurb: "Front-end foundations from my freelance years",
+      items: ["TypeScript", "JavaScript", "Angular", "HTML", "CSS"] },
+    { group: "Workflow", icon: "gear", blurb: "The daily delivery loop",
+      items: ["Git", "GitHub", "GitLab", "CI/CD", "Jira", "Scrum"] },
+    { group: "AI", icon: "spark", blurb: "AI as a daily pair — and a certified one",
+      items: ["AI-assisted development", "AI Fluency (Anthropic)"] }
+  ],
+  philosophy: [
+    "Own features end to end — UI, state, API integration, tests and release builds.",
+    "Every feature ships with automated tests, even when nobody asks for them.",
+    "Pick the state pattern (BLoC, Riverpod, Provider) that fits the feature — not the other way round.",
+    "Hunt down the memory leak and still ship the feature in the same sprint."
+  ],
+  experience: [
+    {
+      role: "Flutter Developer",
+      company: "NTG Clarity",
+      location: "Cairo, Egypt",
+      period: "2023 — Present",
+      summary: "Scrum team of 8–15 Flutter developers working alongside backend and design (Jira, GitLab, code review by seniors and tech leads). Grew from building UI screens to owning complete features, from first widget to release build.",
+      bullets: [
+        "Built and maintained Flutter mobile and web apps with BLoC, Riverpod and Provider, choosing the pattern to fit each feature.",
+        "Integrated REST APIs with Dio and HTTP, handled async data flows, and added Firebase Auth, GPS, biometric login and push notifications.",
+        "Wrote automated tests for every delivered feature, including when tests were not required by the task.",
+        "Tracked down and fixed memory leaks and crashes while delivering new features and enhancements in parallel.",
+        "Produced Android release builds and carried features through to production."
+      ],
+      apps: ["elme", "aura", "salaty"]
+    },
+    {
+      role: "Front-End Developer",
+      company: "Freelance",
+      location: "Remote",
+      period: "2022 — 2023",
+      bullets: [
+        "Built responsive web interfaces with Angular, TypeScript, HTML, CSS and JavaScript. Sample: <a href=\"https://github.com/Goudaomar1/Omar-user--market\" target=\"_blank\" rel=\"noopener\">Omar-user--market</a>."
+      ]
+    }
+  ],
+  projects: [
+    {
+      id: "elme",
+      name: "Elme",
+      kicker: "Employee Services Platform",
+      client: "Built by NTG Clarity for ELM Company · Saudi Arabia",
+      tag: "Google Play · Enterprise",
+      one: "Employee self-service for ELM Company — leave, attendance, benefits, expenses and assets, in Arabic and English",
+      metric: "~500",
+      metricLabel: "internal users",
+      resultNote: "first release live on Google Play, updated November 2026",
+      badges: [{ kind: "play", url: "https://play.google.com/store/apps/details?id=sa.elm.elme" }],
+      hue: 0,
+      highlights: [
+        "Leave requests, leave balances, timesheets and attendance issues.",
+        "Benefit, school allowance, expense and travel requests with approval tracking and receipt uploads.",
+        "Assigned-asset viewing, asset write-off requests, system access requests and business-card requests.",
+        "Learning certificates, idea submission, announcements and request-status notifications.",
+        "Took full ownership of features end to end — the client issued a formal Certificate of Thanks for this work."
+      ],
+      problem: "ELM Company employees handled leave, attendance, benefits, expenses and assets across separate channels and manual follow-up — slow to request, hard to track.",
+      approach: "A bilingual (Arabic / English) Flutter app maintained by NTG Clarity, where I owned features end to end: request flows, approval tracking, receipt uploads and status notifications on top of the company's REST APIs, carried through to the Android release build.",
+      award: "Issued by the client (ELM) in recognition of full end-to-end ownership of the delivered features.",
+      stack: ["Flutter", "Dart", "REST API", "Dio", "Push notifications", "Arabic / English"]
+    },
+    {
+      id: "aura",
+      name: "Aura",
+      kicker: "Enterprise Mobile Platform",
+      client: "NTG Clarity · formerly NTG Apps · built on the NTG Aura platform",
+      tag: "Google Play · Enterprise",
+      one: "Secure mobile access to the business apps, forms, approvals and dashboards built on the NTG Aura platform",
+      metric: "1k+",
+      metricLabel: "internal users",
+      resultNote: "English, French, German and Arabic interfaces",
+      badges: [{ kind: "play", url: "https://play.google.com/store/apps/details?id=com.ntg.smart2go" }],
+      hue: 32,
+      highlights: [
+        "Secure sign-in with administrator-issued credentials and role-based access control.",
+        "Approvals, forms and dashboards with real-time push notifications.",
+        "Full English, French, German and Arabic interfaces."
+      ],
+      problem: "Employees needed one secure place to reach the apps, forms, approvals and dashboards their company built on the NTG Aura platform — from a phone, with the right access for each role.",
+      approach: "A Flutter client for the NTG Aura platform: administrator-issued credentials, role-based access control and real-time push notifications, localised into four languages.",
+      stack: ["Flutter", "Dart", "REST API", "Role-based access", "Push notifications", "4 languages"]
+    },
+    {
+      id: "salaty",
+      name: "Salaty",
+      kicker: "Muslim Companion App",
+      client: "NTG Clarity · Google Play and the App Store",
+      tag: "Google Play · App Store",
+      one: "Prayer times, athan, Qur'an, azkar and Qibla — free, no ads, no accounts, no tracking",
+      metric: "50K+",
+      metricLabel: "downloads",
+      resultNote: "rated 5.0 on Google Play · also on the App Store",
+      badges: [
+        { kind: "play", url: "https://play.google.com/store/apps/details?id=com.ntg.praytimes" },
+        { kind: "ios" }
+      ],
+      hue: -62,
+      highlights: [
+        "Islamic companion app (prayer times, athan, Qur'an, azkar, Qibla) on Google Play and the App Store — free, no ads, no accounts, no tracking.",
+        "Built the Qur'an recitation check using speech-to-text AI (Zipformer): the app listens to the user recite and corrects them from any ayah.",
+        "AI-assisted tajweed marking in the Mushaf, with 17 reciters, verse-level highlighting and offline surah downloads.",
+        "Worship Tracker for obligatory and voluntary prayers, daily wird and fasting, plus sunnah fasting reminders."
+      ],
+      problem: "Muslims need a companion they can trust for prayer times, Qur'an recitation and daily worship — without ads, accounts or tracking getting in the way.",
+      approach: "A Flutter app where I built the AI-assisted Qur'an features and the Worship Tracker: speech-to-text AI (Zipformer) checks the user's recitation against any ayah, tajweed markings are AI-assisted in the Mushaf, and the tracker keeps prayers, wird and fasting in one place with sunnah fasting reminders.",
+      stack: ["Flutter", "Dart", "Speech-to-text AI (Zipformer)", "GPS", "Push notifications", "Offline storage"]
+    },
+    {
+      id: "market",
+      name: "Omar Market",
+      kicker: "Angular E-commerce UI",
+      client: "Freelance · open source on GitHub",
+      tag: "GitHub · Angular 16",
+      one: "User-facing UI of an Angular e-commerce project — responsive interfaces with Angular, TypeScript, HTML, CSS and JavaScript",
+      badges: [{ kind: "github", url: "https://github.com/Goudaomar1/Omar-user--market" }],
+      hue: 190,
+      highlights: [
+        "Responsive storefront UI built with Angular components and TypeScript.",
+        "Companion admin UI published as Admin-market on GitHub."
+      ],
+      problem: "The user-facing side of an e-commerce product needed a clean, responsive interface built on a modern component framework.",
+      approach: "Built with Angular 16 and TypeScript, structured as reusable components with HTML and CSS — the sample referenced in my freelance experience.",
+      stack: ["Angular 16", "TypeScript", "JavaScript", "HTML", "CSS"]
+    }
+  ],
+  education: {
+    degree: { title: "Bachelor of Laws", org: "Cairo University", note: "Legal background — contracts, negotiation and clear writing are part of the toolkit." },
+    certs: [
+      { title: "AI Fluency: Framework and Foundations", org: "Anthropic · Claude Academy — June 2026", url: "https://academy.claude.com/verify/a27341aee003a8275c82f18669bfb53e", cta: "Verify badge" },
+      { title: "CS50: Introduction to Computer Science", org: "Harvard University" },
+      { title: "Flutter & Dart — The Complete Guide", org: "Course by Maximilian Schwarzmüller" },
+      { title: "English C1 · ICDL Certification", org: "Professional working proficiency · ICDL" }
+    ]
+  }
+};
+
+/* ============================================================
+   ICONS — inline SVG, stroke = currentColor, one accent palette
+   ============================================================ */
+const I = {
+  home: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 10.5 12 3.5l8.5 7"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5.5h4V20"/></svg>',
+  work: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7.5" width="18" height="12.5" rx="2.5"/><path d="M8.5 7.5V6a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v1.5"/><path d="M3 13h18"/></svg>',
+  skills: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2.5 4.5 14h6l-1 7.5L18 10h-6z"/></svg>',
+  contact: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>',
+  back: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>',
+  sun: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5 5l1.4 1.4M17.6 17.6 19 19M19 5l-1.4 1.4M6.4 17.6 5 19"/></svg>',
+  moon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 13.2A8.5 8.5 0 1 1 10.8 3.5a7 7 0 0 0 9.7 9.7z"/></svg>',
+  soundOn: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18 6a9 9 0 0 1 0 12"/></svg>',
+  soundOff: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="m16 9 6 6M22 9l-6 6"/></svg>',
+  copy: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>',
+  check: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5L20 6.5"/></svg>',
+  mail: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>',
+  phone: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l1.5 4L8 9.5a12 12 0 0 0 6.5 6.5L17 13.5l4 1.5v4a2 2 0 0 1-2.2 2A17 17 0 0 1 3 6.2 2 2 0 0 1 5 4z"/></svg>',
+  pin: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>',
+  chev: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg>',
+  arrow: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>',
+  spark: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg>',
+  dl: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0 4-4m-4 4-4-4"/><path d="M4 19h16"/></svg>',
+  cap: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m12 4 10 5-10 5L2 9z"/><path d="M6 11.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.5"/></svg>',
+  medal: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="5.5"/><path d="m12 14.5-1.6 3.1-3.4.6 2.4 2.5-.5 3.4 3.1-1.7 3.1 1.7-.5-3.4 2.4-2.5-3.4-.6z"/></svg>',
+  send: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3 10.5 13.5"/><path d="M21 3l-6.5 18-4-7.5L3 9.5z"/></svg>',
+  code: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4.5l-3 15"/></svg>',
+  layers: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 9 5-9 5-9-5z"/><path d="m3 13 9 5 9-5"/></svg>',
+  compass: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg>',
+  gear: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M18.5 5.5l-1.7 1.7M7.2 16.8l-1.7 1.7"/></svg>',
+  bulb: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.8.6 1.2 1.2 1.4 2.2h4.4c.2-1 .6-1.6 1.4-2.2A6 6 0 0 0 12 3z"/></svg>',
+  route: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="19" r="2.2"/><circle cx="18" cy="5" r="2.2"/><path d="M8.2 19H14a4 4 0 0 0 0-8H9a4 4 0 0 1 0-8h5.8"/></svg>',
+  growth: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18"/><path d="M6.5 20v-5M11 20V9M15.5 20v-7M20 20V4"/></svg>',
+  bug: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="7" width="10" height="12" rx="5"/><path d="M9 7a3 3 0 0 1 6 0M7 11H3.5M7 15H4M17 11h3.5M17 15h3M12 7v12M9.5 4.5 8 3M14.5 4.5 16 3"/></svg>',
+  github: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.6.5.5 5.6.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.2.8-.6v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.4-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0C17.3 4.6 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.1.7.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.6 18.4.5 12 .5z"/></svg>',
+  play: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.5 3.6c-.3.3-.5.8-.5 1.4v14c0 .6.2 1.1.5 1.4l.1.1 7.9-7.9v-.2L4.6 3.5l-.1.1z"/><path d="m15.1 15.4-2.6-2.6v-.2l2.6-2.6.1.1 3.1 1.7c.9.5.9 1.3 0 1.8l-3.1 1.7-.1.1z"/><path d="m15.2 15.3-2.7-2.7-7.9 7.9c.3.3.8.3 1.3 0l9.3-5.2z"/><path d="M15.2 8.7 5.9 3.5c-.5-.3-1-.3-1.3 0l7.9 7.9 2.7-2.7z"/></svg>',
+  apple: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.6-1-2.6-3.9zM14 5.4c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.2-.6 2.8-1.4z"/></svg>',
+  book: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h14v16H6a2 2 0 0 0-2 2z"/><path d="M4 19a2 2 0 0 1 2-2h14"/></svg>',
+  refresh: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 1 0-2.3 6.3"/><path d="M20 5v6h-6"/></svg>',
+  globe: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.4 3.8 5.6 3.8 9s-1.3 6.6-3.8 9c-2.5-2.4-3.8-5.6-3.8-9S9.5 5.4 12 3z"/></svg>'
+};
+
+/* ============================================================
+   PALETTE — seed → full tonal scale, live-recomputed
+   ============================================================ */
+const Palette = {
+  cur: "#0A84FF",
+  presets: ["#0A84FF", "#7C4DFF", "#FF453A", "#FF9F0A", "#34C759", "#FF2D55", "#00C7BE", "#BF5AF2"],
+  hexRgb(h) { h = h.replace("#", ""); if (h.length === 3) h = h.split("").map(c => c + c).join(""); const n = parseInt(h, 16); return [(n >> 16) & 255, (n >> 8) & 255, n & 255]; },
+  rgbHex(r, g, b) { return "#" + [r, g, b].map(v => Math.round(Math.max(0, Math.min(255, v))).toString(16).padStart(2, "0")).join(""); },
+  mix(a, b, t) { const A = this.hexRgb(a), B = this.hexRgb(b); return this.rgbHex(A[0] + (B[0] - A[0]) * t, A[1] + (B[1] - A[1]) * t, A[2] + (B[2] - A[2]) * t); },
+  shift(hex, dh, dl) {
+    let [r, g, b] = this.hexRgb(hex); r /= 255; g /= 255; b /= 255;
+    const mx = Math.max(r, g, b), mn = Math.min(r, g, b); let h, s, l = (mx + mn) / 2;
+    if (mx === mn) { h = s = 0; } else {
+      const d = mx - mn; s = l > 0.5 ? d / (2 - mx - mn) : d / (mx + mn);
+      switch (mx) { case r: h = ((g - b) / d + (g < b ? 6 : 0)); break; case g: h = ((b - r) / d + 2); break; default: h = ((r - g) / d + 4); }
+      h /= 6;
+    }
+    h = (h + dh / 360 + 1) % 1; l = Math.max(0, Math.min(1, l + dl));
+    const hue2 = (p, q, t) => { if (t < 0) t += 1; if (t > 1) t -= 1; if (t < 1 / 6) return p + (q - p) * 6 * t; if (t < 1 / 2) return q; if (t < 2 / 3) return p + (q - p) * (2 / 3 - t) * 6; return p; };
+    let q2, p2;
+    if (s === 0) { r = g = b = l; } else { q2 = l < 0.5 ? l * (1 + s) : l + s - l * s; p2 = 2 * l - q2; r = hue2(p2, q2, h + 1 / 3); g = hue2(p2, q2, h); b = hue2(p2, q2, h - 1 / 3); }
+    return this.rgbHex(r * 255, g * 255, b * 255);
+  },
+  lum(hex) { const [r, g, b] = this.hexRgb(hex); return (0.2126 * r + 0.7152 * g + 0.0722 * b) / 255; },
+  apply(hex) {
+    this.cur = hex;
+    const l = this.lum(hex), on = l > 0.55 ? "#0a1220" : "#ffffff";
+    const s = document.documentElement.style;
+    s.setProperty("--seed", hex); s.setProperty("--seed-rgb", this.hexRgb(hex).join(","));
+    s.setProperty("--accent", hex); s.setProperty("--accent-rgb", this.hexRgb(hex).join(","));
+    s.setProperty("--on-accent", on);
+    s.setProperty("--accent-strong", this.mix(hex, "#000000", l > 0.5 ? 0.22 : 0.08));
+    s.setProperty("--accent-soft", this.mix(hex, "#ffffff", 0.3));
+    s.setProperty("--accent-shine", this.mix(hex, "#ffffff", 0.22));
+    s.setProperty("--accent-text-l", this.mix(hex, "#000000", 0.28));
+    s.setProperty("--accent-text-d", this.mix(hex, "#ffffff", 0.38));
+    s.setProperty("--grad-a", hex);
+    s.setProperty("--grad-b", this.shift(hex, 16, 0.1));
+    s.setProperty("--grad-c", this.shift(hex, -12, 0.18));
+    try { localStorage.setItem("cv_seed", hex); } catch (e) { }
+    this.syncUI();
+  },
+  syncUI() {
+    document.querySelectorAll(".swatch").forEach(w => w.classList.toggle("on", w.dataset.seed.toLowerCase() === this.cur.toLowerCase()));
+    const ci = document.getElementById("seedColor"); if (ci) ci.value = this.cur;
+    const dot = document.querySelector(".seed-custom .dot2"); if (dot) dot.style.background = this.cur;
+  }
+};
+
+/* ============================================================
+   THEME — light / dark / auto with crossfade, saved
+   ============================================================ */
+const Theme = {
+  mode: "auto",
+  init() { try { this.mode = localStorage.getItem("cv_theme") || "auto"; } catch (e) { } this.apply(); const mq = window.matchMedia("(prefers-color-scheme: dark)"); if (mq.addEventListener) mq.addEventListener("change", () => { if (this.mode === "auto") this.apply(); }); },
+  isDark() { return this.mode === "dark" || (this.mode === "auto" && window.matchMedia("(prefers-color-scheme: dark)").matches); },
+  apply() {
+    document.documentElement.dataset.theme = this.isDark() ? "dark" : "light";
+    const mt = document.getElementById("metaTheme"); if (mt) mt.content = this.isDark() ? "#090d14" : "#eef1f6";
+    updateThemeBtn();
+  },
+  toggle() {
+    const ov = document.getElementById("themeOverlay");
+    ov.classList.add("on");
+    setTimeout(() => {
+      this.mode = this.mode === "auto" ? (this.isDark() ? "light" : "dark") : (this.mode === "dark" ? "light" : "dark");
+      try { localStorage.setItem("cv_theme", this.mode); } catch (e) { }
+      this.apply();
+      setTimeout(() => ov.classList.remove("on"), 200);
+    }, 190);
+  }
+};
+function updateThemeBtn() {
+  const b = document.getElementById("themeBtn"); if (!b) return;
+  b.innerHTML = Theme.isDark() ? I.sun : I.moon;
+  b.setAttribute("aria-label", Theme.mode === "auto" ? "Theme: system — switch to " + (Theme.isDark() ? "light" : "dark") : "Theme: " + Theme.mode + " — switch");
+}
+
+/* ============================================================
+   FEEL — haptics + optional micro click (muted by default)
+   ============================================================ */
+const Feel = {
+  on: false, ctx: null,
+  init() { try { this.on = localStorage.getItem("cv_sound") === "1"; } catch (e) { } },
+  tap() { try { if (navigator.vibrate) navigator.vibrate(8); } catch (e) { } if (!this.on) return; try { if (!this.ctx) this.ctx = new (window.AudioContext || window.webkitAudioContext)(); if (this.ctx.state === "suspended") this.ctx.resume(); const t = this.ctx.currentTime, o = this.ctx.createOscillator(), g = this.ctx.createGain(); o.type = "sine"; o.frequency.setValueAtTime(2100, t); g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(0.05, t + 0.005); g.gain.exponentialRampToValueAtTime(0.0001, t + 0.06); o.connect(g); g.connect(this.ctx.destination); o.start(t); o.stop(t + 0.07); } catch (e) { } },
+  toggle() { this.on = !this.on; try { localStorage.setItem("cv_sound", this.on ? "1" : "0"); } catch (e) { } if (this.on) this.tap(); updateSoundBtn(); snackbar(this.on ? "Click sound on" : "Click sound off"); }
+};
+function updateSoundBtn() {
+  const b = document.getElementById("soundBtn"); if (!b) return;
+  b.innerHTML = Feel.on ? I.soundOn : I.soundOff;
+  b.setAttribute("aria-label", Feel.on ? "Mute click sound" : "Enable click sound");
+}
+
+/* ============================================================
+   UI HELPERS — snackbar, clipboard, ripple, counters, reveals
+   ============================================================ */
+let sbTimer;
+function snackbar(msg, ms) {
+  const el = document.getElementById("snackbar"); if (!el) return;
+  el.textContent = msg; el.classList.add("show");
+  clearTimeout(sbTimer); sbTimer = setTimeout(() => el.classList.remove("show"), ms || 2600);
+}
+function copyText(t, msg) {
+  const done = () => snackbar(msg || "Copied to clipboard");
+  const fb = () => {
+    const ta = document.createElement("textarea"); ta.value = t;
+    ta.style.cssText = "position:fixed;top:0;left:0;opacity:0"; document.body.appendChild(ta);
+    ta.focus(); ta.select(); let ok = false; try { ok = document.execCommand("copy"); } catch (e) { } ta.remove();
+    ok ? done() : snackbar("Couldn't copy — select it manually");
+  };
+  if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(done).catch(fb); else fb();
+}
+/* ============================================================
+   LINK FALLBACK — when the CV is shown inside a sandboxed frame
+   (in-app previews), the browser blocks new tabs, mailto:, tel:
+   and downloads. We can't leave the frame, so we show the link
+   in a bottom sheet with Copy buttons, which still work there.
+   In a normal browser tab nothing here ever runs — links behave natively.
+   ============================================================ */
+function isEmbedded() { try { return window.self !== window.top; } catch (e) { return true; } }
+const Sheet = {
+  open: false,
+  show(opts) {
+    const el = document.getElementById("linkSheet"); if (!el) return;
+    document.getElementById("sheetTitle").textContent = opts.title || "Open link";
+    const note = document.getElementById("sheetNote");
+    note.textContent = opts.note || ""; note.hidden = !opts.note;
+    document.getElementById("sheetRows").innerHTML = (opts.rows || []).map(r =>
+      '<div class="sheet-row"><div class="sheet-row-t"><b>' + r.label + '</b><span>' + r.value + '</span></div><div class="sheet-row-a">' +
+        (r.href ? '<a class="mini-btn r" href="' + r.href + '" data-raw' + (r.ext ? ' target="_blank" rel="noopener"' : '') + ' aria-label="' + (r.actionLabel || "Open") + '" title="' + (r.actionLabel || "Open") + '">' + (r.icon || I.arrow) + '</a>' : '') +
+        '<button class="mini-btn r" data-copy="' + r.copy + '" data-msg="' + r.label + ' copied to clipboard" aria-label="Copy ' + r.label + '" title="Copy">' + I.copy + '</button>' +
+      '</div></div>').join("");
+    el.hidden = false; this.open = true;
+    requestAnimationFrame(() => el.classList.add("show"));
+  },
+  close() {
+    const el = document.getElementById("linkSheet"); if (!el || !this.open) return;
+    this.open = false; el.classList.remove("show");
+    setTimeout(() => { if (!this.open) el.hidden = true; }, 300);
+  }
+};
+/* external http(s) link → try a new tab; if the frame blocks it, fall back to the sheet */
+function openExternal(url, title) {
+  if (!isEmbedded()) { const w = window.open(url, "_blank"); if (w) { try { w.opener = null; } catch (e) { } } return; }
+  const w = window.open(url, "_blank");
+  if (w) { try { w.opener = null; } catch (e) { } return; }
+  Sheet.show({ title: title || "Open link", note: "This preview can't open other sites. Copy the link, or open this CV in its own browser tab.",
+    rows: [{ label: "Link", value: url.replace(/^https?:\/\//, ""), copy: url, href: url, ext: true, actionLabel: "Try opening in a new tab", icon: I.arrow }] });
+}
+function bindLinkFallbacks() {
+  document.addEventListener("click", e => {
+    if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    const a = e.target.closest("a[href]"); if (!a || a.hasAttribute("data-raw")) return;
+    const href = a.getAttribute("href") || "";
+    if (!isEmbedded()) return;                                   // normal browser tab → native behaviour
+    if (/^(mailto|tel):/i.test(href)) {
+      e.preventDefault();
+      Sheet.show({ title: "Say hello", note: "This preview can't hand off to your email or phone app — copy the details instead.",
+        rows: [
+          { label: "Email", value: CV.email, copy: CV.email, href: "mailto:" + CV.email, actionLabel: "Open email app", icon: I.mail },
+          { label: "Phone / WhatsApp", value: CV.phone, copy: CV.phone, href: "tel:" + CV.phoneRaw, actionLabel: "Call", icon: I.phone }
+        ] });
+      return;
+    }
+    if (/^https?:/i.test(href)) {
+      e.preventDefault();
+      const w = window.open(href, "_blank");
+      if (w) { try { w.opener = null; } catch (err) { } return; }
+      Sheet.show({ title: (a.getAttribute("aria-label") || "Open link").replace(/\s*\(opens in a new tab\)/i, ""), note: "This preview can't open other sites. Copy the link, or open this CV in its own browser tab.",
+        rows: [{ label: "Link", value: href.replace(/^https?:\/\//, ""), copy: href, href: href, ext: true, actionLabel: "Try opening in a new tab", icon: I.arrow }] });
+    }
+  });
+  document.addEventListener("click", e => { if (e.target.closest("[data-sheet-close]")) Sheet.close(); });
+}
+/* ripple — expanding circle, Material-style (skip for reduced motion) */
+document.addEventListener("pointerdown", e => {
+  if (e.button !== 0) return;
+  const t = e.target.closest(".r, button, a");
+  if (!t) return;
+  const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (!reduced) {
+    const rect = t.getBoundingClientRect();
+    const d = Math.max(rect.width, rect.height) * 2.1;
+    const r = document.createElement("span");
+    r.className = "ripple";
+    r.style.cssText = `width:${d}px;height:${d}px;left:${e.clientX - rect.left - d / 2}px;top:${e.clientY - rect.top - d / 2}px`;
+    t.appendChild(r);
+    r.addEventListener("animationend", () => r.remove());
+  }
+  Feel.tap();
+});
+/* animated stat counters */
+const statIO = new IntersectionObserver(entries => {
+  entries.forEach(en => {
+    if (!en.isIntersecting) return;
+    const el = en.target; statIO.unobserve(el);
+    const target = parseFloat(el.dataset.v), pre = el.dataset.pre || "", suf = el.dataset.suf || "";
+    const t0 = performance.now(), dur = 1200;
+    const fmt = v => v >= 1000 ? (v / 1000).toFixed(1).replace(/\.0$/, "") + "k" : Math.round(v).toString();
+    (function step(now) {
+      const p = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - p, 3);
+      el.textContent = pre + fmt(target * e) + suf;
+      if (p < 1) requestAnimationFrame(step); else el.textContent = pre + fmt(target) + suf;
+    })(t0);
+  });
+}, { threshold: 0.4 });
+/* scroll-linked reveals, staggered 60ms per sibling */
+const revealIO = new IntersectionObserver(entries => {
+  entries.forEach(en => {
+    if (en.isIntersecting) { revealIO.unobserve(en.target); en.target.classList.add("in"); }
+  });
+}, { threshold: 0.12, rootMargin: "0px 0px -6% 0px" });
+function wireReveals(root) {
+  (root || document).querySelectorAll(".reveal:not(.in)").forEach((el, i) => { el.style.transitionDelay = Math.min(i % 8, 7) * 60 + "ms"; revealIO.observe(el); });
+}
+function wireStats(root) {
+  (root || document).querySelectorAll(".count").forEach(el => statIO.observe(el));
+}
+
+/* ============================================================
+   ROUTER — stack, history, shared-axis transitions, swipe-back
+   Every pushed screen gets a shareable URL hash (#salaty, #about …)
+   ============================================================ */
+const ROOTS = ["home", "work", "skills", "contact"];
+const TABS = [
+  { id: "home", label: "Home", icon: I.home, title: "Portfolio", sub: "Omar Mahmoud Gouda" },
+  { id: "work", label: "Work", icon: I.work, title: "Work", sub: "Apps · Experience · Education" },
+  { id: "skills", label: "Skills", icon: I.skills, title: "Skills", sub: "The stack I ship with" },
+  { id: "contact", label: "Contact", icon: I.contact, title: "Contact", sub: "Let's build something" }
+];
+const PUSHED = {
+  about: ["About me", "The person behind the apps"],
+  experience: ["Experience", "Where I've worked"],
+  education: ["Education & Certifications", "Never stop learning"]
+};
+const Nav = {
+  stack: ["home"], token: 0, scrollPos: {},
+  el(id) { return document.querySelector('.screen[data-screen="' + id + '"]'); },
+  top() { return this.stack[this.stack.length - 1]; },
+  /* "#salaty" ⇄ screen "project-salaty"; the home tab keeps a clean URL */
+  urlFor(st) { const id = st[st.length - 1]; const h = id.indexOf("project-") === 0 ? id.slice(8) : id; return h === "home" ? (location.pathname + location.search) : "#" + h; },
+  pushState(st) { const s = { stack: st.slice() }; try { history.pushState(s, "", this.urlFor(st)); } catch (e) { try { history.pushState(s, ""); } catch (e2) { } } },
+  replaceState(st) { const s = { stack: st.slice() }; try { history.replaceState(s, "", this.urlFor(st)); } catch (e) { try { history.replaceState(s, ""); } catch (e2) { } } },
+  fromHash() {
+    let h = ""; try { h = decodeURIComponent(location.hash.replace(/^#\/?/, "")).trim(); } catch (e) { h = ""; }
+    if (!h) return null;
+    const id = this.el(h) ? h : (this.el("project-" + h) ? "project-" + h : null);
+    if (!id) return null;
+    return ROOTS.indexOf(id) > -1 ? [id] : ["home", id];
+  },
+  push(id) {
+    if (this.top() === id) return;
+    this.stack.push(id);
+    this.applyScreen(id, "push");
+    this.pushState(this.stack);
+    this.chrome();
+  },
+  manualPop() {
+    if (this.stack.length <= 1) return;
+    this.stack.pop();
+    this.applyScreen(this.stack[this.stack.length - 1], "back");
+    this.chrome();
+  },
+  back() {
+    if (this.stack.length <= 1) return;
+    const hs = history.state;
+    if (hs && Array.isArray(hs.stack) && hs.stack.length > 1) { try { history.back(); } catch (e) { this.manualPop(); } }
+    else this.manualPop();
+  },
+  toTab(id) {
+    const cur = this.top();
+    if (cur === id) { const scr = this.el(id); if (scr) scr.scrollTo({ top: 0, behavior: "smooth" }); return; }
+    if (ROOTS.indexOf(cur) > -1) {
+      const dir = ROOTS.indexOf(id) > ROOTS.indexOf(cur) ? "push" : "back";
+      this.stack = [id]; this.applyScreen(id, dir);
+    } else {
+      this.stack = [id]; this.applyScreen(id, "replace");
+    }
+    this.replaceState(this.stack);
+    this.chrome();
+  },
+  onPopState(e) {
+    const st = e.state;
+    let target = (st && Array.isArray(st.stack) && st.stack.length) ? st.stack : (this.fromHash() || ["home"]);
+    if (!target.every(id => this.el(id))) target = ["home"];
+    const mem = this.stack;
+    const dir = target.length < mem.length ? "back" : (target.length > mem.length ? "push" : (target[target.length - 1] !== mem[mem.length - 1] ? "replace" : null));
+    if (!dir) return;
+    this.stack = target.slice();
+    this.applyScreen(this.top(), dir);
+    this.chrome();
+  },
+  applyScreen(id, mode) {
+    const token = ++this.token;
+    const next = this.el(id); if (!next) return;
+    const cur = document.querySelector(".screen.active");
+    if (cur === next) { next.scrollTop = 0; return; }
+    if (cur) this.scrollPos[cur.dataset.screen] = cur.scrollTop;
+    // clean any in-flight transition state (including a screen left "leaving" by an earlier replace)
+    document.querySelectorAll(".screen.anim,.screen.under,.screen.leaving").forEach(s => {
+      s.classList.remove("anim", "leaving", "exitFwd", "exitBack", "enterFwd", "enterBack", "under", "under-pos");
+      s.style.cssText = "";
+    });
+    next.classList.add("active");
+    next.style.zIndex = "2";
+    if (this.scrollPos[id]) next.scrollTop = this.scrollPos[id];
+    if (cur && mode !== "replace") {
+      cur.style.zIndex = "1";
+      cur.classList.add("leaving"); // keeps the outgoing screen visible during its exit animation
+      if (mode === "push") { cur.classList.add("exitFwd", "anim"); next.classList.add("enterFwd", "anim"); }
+      else { cur.classList.add("exitBack", "anim"); next.classList.add("enterBack", "anim"); }
+      setTimeout(() => {
+        if (token !== this.token) return;
+        [cur, next].forEach(s => { if (s) { s.classList.remove("anim", "leaving", "exitFwd", "exitBack", "enterFwd", "enterBack", "under", "under-pos"); s.style.cssText = ""; } });
+        cur.classList.remove("active");
+      }, 560);
+    } else {
+      // replace: swap instantly, make sure the outgoing screen is fully hidden afterwards
+      if (cur) { cur.classList.remove("active", "leaving", "anim"); cur.style.cssText = ""; }
+      next.classList.remove("enterFwd", "anim");
+      next.style.zIndex = "";
+    }
+    this.chrome();
+  },
+  chrome() {
+    const top = this.top();
+    const backBtn = document.getElementById("backBtn");
+    if (backBtn) { backBtn.classList.toggle("hidden", this.stack.length <= 1); backBtn.setAttribute("aria-hidden", this.stack.length <= 1 ? "true" : "false"); }
+    // titles
+    const tt = document.getElementById("topbarTitle"), ts = document.getElementById("topbarSub");
+    let title = "", sub = "";
+    const tab = TABS.find(t => t.id === top);
+    if (tab) { title = tab.title; sub = tab.sub; }
+    else if (top.indexOf("project-") === 0) {
+      const p = CV.projects.find(pr => "project-" + pr.id === top);
+      title = p ? p.name : "Project"; sub = p ? p.tag : "Case study";
+    } else if (PUSHED[top]) { title = PUSHED[top][0]; sub = PUSHED[top][1]; }
+    if (tt) tt.textContent = title; if (ts) ts.textContent = sub;
+    // tabs + indicator
+    document.querySelectorAll(".nav-item").forEach(n => {
+      const on = n.dataset.tab === top;
+      n.classList.toggle("active", on);
+      if (on) n.setAttribute("aria-current", "page"); else n.removeAttribute("aria-current");
+    });
+    const ind = document.getElementById("navIndicator");
+    if (ind) {
+      const idx = ROOTS.indexOf(top);
+      if (idx > -1) { ind.style.opacity = "1"; ind.style.left = "calc(" + ((idx + 0.5) * 25) + "% - 27px)"; }
+      else ind.style.opacity = "0";
+    }
+    // FAB — hidden on contact and on pushed screens
+    const fab = document.getElementById("fab");
+    if (fab) {
+      const show = ROOTS.indexOf(top) > -1 && top !== "contact";
+      fab.classList.toggle("gone", !show);
+      const scr = this.el(top);
+      fab.classList.toggle("collapsed", show && !!scr && scr.scrollTop > 8);
+    }
+    // collapsing top bar follows the active screen's scroll position
+    const scr = this.el(top);
+    setTopbarScrolled(!!scr && scr.scrollTop > 8);
+  }
+};
+function setTopbarScrolled(sc) {
+  const tb = document.getElementById("topbar");
+  if (tb) tb.classList.toggle("scrolled", sc);
+}
+function wireScroll(scr) {
+  scr.addEventListener("scroll", () => {
+    const sc = scr.scrollTop > 8;
+    if (scr.classList.contains("active")) {
+      setTopbarScrolled(sc);
+      const fab = document.getElementById("fab");
+      if (fab) fab.classList.toggle("collapsed", sc);
+    }
+  }, { passive: true });
+}
+
+/* swipe-from-left-edge to go back */
+(function initSwipe() {
+  const host = document.getElementById("screens");
+  let sw = null;
+  host.addEventListener("pointerdown", e => {
+    if (Nav.stack.length <= 1) return;
+    if (e.pointerType === "mouse" && e.button !== 0) return;
+    if (e.clientX > 28) return;
+    const scr = e.target.closest(".screen.active");
+    if (!scr || scr.classList.contains("anim")) return;
+    sw = { x: e.clientX, y: e.clientY, scr, moved: false, id: e.pointerId };
+  });
+  host.addEventListener("pointermove", e => {
+    if (!sw || sw.id !== e.pointerId) return;
+    const dx = e.clientX - sw.x, dy = e.clientY - sw.y;
+    if (!sw.moved && Math.abs(dx) > 8) {
+      if (Math.abs(dy) > Math.abs(dx)) { sw = null; return; }
+      sw.moved = true;
+      sw.under = Nav.el(Nav.stack[Nav.stack.length - 2]);
+      if (sw.under) { sw.under.classList.add("under"); requestAnimationFrame(() => sw.under.classList.add("under-pos")); }
+      sw.scr.style.transition = "none";
+    }
+    if (sw.moved && dx > 0) sw.scr.style.transform = "translateX(" + dx + "px)";
+  });
+  const end = e => {
+    if (!sw) return;
+    const dx = e.clientX - sw.x;
+    const done = () => { if (sw.under) sw.under.classList.remove("under", "under-pos"); sw.scr.style.cssText = ""; sw = null; };
+    if (sw.moved && dx > 90) {
+      sw.scr.style.transition = "transform .3s var(--ease-move)";
+      sw.scr.style.transform = "translateX(100%)";
+      setTimeout(() => { done(); Nav.back(); }, 300);
+    } else {
+      if (sw.moved) { sw.scr.style.transition = "transform .3s var(--ease-move)"; sw.scr.style.transform = ""; }
+      done();
+    }
+  };
+  host.addEventListener("pointerup", end);
+  host.addEventListener("pointercancel", end);
+})();
+
+/* container-transform: project card grows into the detail screen */
+function openProject(id, fromEl) {
+  const app = document.getElementById("app"), p = byId(id);
+  if (!p || !fromEl) return;
+  const ar = app.getBoundingClientRect();
+  const rect = fromEl.getBoundingClientRect();
+  const layer = document.createElement("div");
+  layer.className = "ct-layer";
+  layer.style.cssText = "left:" + (rect.left - ar.left) + "px;top:" + (rect.top - ar.top) + "px;width:" + rect.width + "px;height:" + rect.height + "px;border-radius:20px";
+  layer.innerHTML = '<div class="ct-inner" style="background:linear-gradient(135deg,var(--grad-a),var(--grad-c))"><span style="font-size:' + Math.max(30, rect.width * 0.42) + 'px;font-weight:900;color:rgba(255,255,255,.18);letter-spacing:-.05em">' + p.name.charAt(0) + '</span></div>';
+  if (p.hue) layer.querySelector(".ct-inner").style.filter = "hue-rotate(" + p.hue + "deg)";
+  app.appendChild(layer);
+  requestAnimationFrame(() => requestAnimationFrame(() => {
+    layer.style.left = "0px"; layer.style.top = "0px"; layer.style.width = "100%"; layer.style.height = "100%"; layer.style.borderRadius = "0px";
+  }));
+  setTimeout(() => {
+    Nav.push("project-" + p.id);
+    setTimeout(() => layer.remove(), 600);
+  }, 430);
+}
+
+/* ============================================================
+   RENDER — every screen is built from the CV object
+   ============================================================ */
+const byId = id => CV.projects.find(p => p.id === id);
+const badgeOf = (p, kind) => (p.badges || []).find(b => b.kind === kind);
+const hueAttr = p => p.hue ? ' style="filter:hue-rotate(' + p.hue + 'deg)"' : "";
+const hueCSS = p => p.hue ? "filter:hue-rotate(" + p.hue + "deg);" : "";
+/* bold a few phrases inside a plain paragraph */
+function hl(text, phrases) {
+  let out = text;
+  (phrases || []).forEach(ph => { out = out.split(ph).join("<b>" + ph + "</b>"); });
+  return out;
+}
+/* strip inline HTML for plain-text (ATS) output */
+function stripHTML(s) { const d = document.createElement("div"); d.innerHTML = s; return d.textContent; }
+
+function badgesHTML(p) {
+  return (p.badges || []).map(b => {
+    if (b.kind === "play") return '<a class="badge dark" href="' + b.url + '" target="_blank" rel="noopener" aria-label="' + p.name + ' on Google Play (opens in a new tab)">' + I.play + '<span><small>Get it on</small><b>Google Play</b></span></a>';
+    if (b.kind === "github") return '<a class="badge dark" style="background:#24292f" href="' + b.url + '" target="_blank" rel="noopener" aria-label="' + p.name + ' source on GitHub (opens in a new tab)">' + I.github + '<span><small>Source on</small><b>GitHub</b></span></a>';
+    if (b.kind === "ios") return '<span class="badge outline" title="Also available on the App Store">' + I.apple + '<span><small>Also on</small><b>App Store</b></span></span>';
+    return "";
+  }).join("");
+}
+function projectRow(p, mini) {
+  return '<button class="prow' + (mini ? " mini" : " card card-link") + ' r" data-project="' + p.id + '"' + (mini ? "" : ' style="margin-bottom:12px"') + '>' +
+    '<span class="prow-art" style="background:linear-gradient(135deg,var(--grad-a),var(--grad-c));' + hueCSS(p) + '">' + p.name.charAt(0) + '</span>' +
+    '<span class="prow-info"><b>' + p.name + '</b><span>' + p.one + '</span><em>' + (p.metric ? p.metric + " " + p.metricLabel : p.kicker) + '</em></span>' +
+    '<span class="go">' + I.chev + '</span></button>';
+}
+function projectCard(p) {
+  return '<article class="card pcard r" data-project="' + p.id + '">' +
+    '<div class="art"' + hueAttr(p) + '>' +
+      '<span class="kick">' + p.kicker + '</span>' +
+      '<span class="glyph" aria-hidden="true">' + p.name.charAt(0) + '</span>' +
+      badgesHTML(p) +
+    '</div>' +
+    '<div class="body">' +
+      '<h3>' + p.name + ' <small>' + p.tag + '</small></h3>' +
+      '<p class="one">' + I.check + '<span>' + p.one + '</span></p>' +
+      '<div class="foot"><span class="res">' + (p.metric ? p.metric + " " + p.metricLabel : p.tag) + '</span>' +
+      '<button class="open r" data-project="' + p.id + '" aria-label="Open the ' + p.name + ' case study">Open case study ' + I.chev + '</button></div>' +
+    '</div></article>';
+}
+function timeline(full, attrs) {
+  return '<div class="timeline" ' + (attrs || "") + '>' + CV.experience.map(x =>
+    '<div class="tl-item reveal"><span class="tl-node"></span><div class="card tl-card">' +
+      '<b class="role">' + x.role + '</b><p class="co">' + x.company + '</p>' +
+      '<div class="meta"><span>' + x.period + '</span><span>' + x.location + '</span></div>' +
+      (x.summary ? '<p class="sum">' + x.summary + '</p>' : "") +
+      '<ul>' + (full ? x.bullets : x.bullets.slice(0, 2)).map(b => '<li>' + b + '</li>').join("") + '</ul>' +
+      (full && x.apps ? '<div class="tl-apps"><p class="tl-apps-h">Shipped apps</p>' + x.apps.map(id => { const p = byId(id); return p ? projectRow(p, true) : ""; }).join("") + '</div>' : "") +
+    '</div></div>').join("") + '</div>';
+}
+function pdfBtn() {
+  /* Opens the browser's print dialog (same as Ctrl+P) → "Save as PDF". No external file needed. */
+  return '<button class="btn secondary full r" data-print aria-label="Save the CV as a PDF (opens your browser\'s print dialog)">' + I.dl + ' Save as PDF</button>';
+}
+function seedCard() {
+  return '<div class="card card-pad reveal" style="margin-top:24px"><div class="seed-head"><h3>Theme seed</h3><button class="icon-btn tiny r" id="seedReset" aria-label="Reset seed color to blue" title="Reset to blue">' + I.refresh + '</button></div>' +
+    '<p class="seed-sub">Pick a seed — the whole palette re-tones live.</p>' +
+    '<div class="seed-swatches">' + Palette.presets.map(h => '<button class="swatch" data-seed="' + h + '" style="background:' + h + '" aria-label="Seed color ' + h + '" title="' + h + '"></button>').join("") + '</div>' +
+    '<label class="seed-custom r" for="seedColor"><span class="dot2"></span>Custom…<input type="color" id="seedColor" value="' + Palette.cur + '" aria-label="Pick any seed color"></label>' +
+    '</div>';
+}
+
+const Render = {
+  home() {
+    const apps = CV.projects.filter(p => badgeOf(p, "play"));
+    return '<section class="screen tab" data-screen="home" aria-label="Home">' +
+      '<div class="hero">' +
+        '<span class="greet">' + I.spark + ' Hello, I\'m</span>' +
+        '<h1>' + CV.firstName + ' ' + CV.middleName + '<br><span class="hl">' + CV.lastName + '</span></h1>' +
+        '<p class="role"><span class="pill-dot"></span>' + CV.title + ' · ' + CV.platform + '</p>' +
+        '<p class="tag">' + CV.tagline + '</p>' +
+        '<div class="chips">' +
+          '<button class="chip accent r" data-go="about">About me</button>' +
+          '<button class="chip accent r" data-go="experience">Experience</button>' +
+          '<button class="chip accent r" data-go="education">Education</button>' +
+          '<a class="chip r" href="' + CV.links.github + '" target="_blank" rel="noopener" aria-label="GitHub profile (opens in a new tab)">GitHub ' + I.arrow + '</a>' +
+        '</div>' +
+      '</div>' +
+      '<div class="stat-grid hero-stats reveal">' + CV.stats.map(s =>
+        '<div class="stat"><b><i class="count" data-v="' + s.v + '" data-pre="' + s.pre + '" data-suf="' + s.suf + '">' + s.pre + '0' + s.suf + '</i></b><span>' + s.label + '</span></div>').join("") + '</div>' +
+      '<div class="section-head reveal"><h2>About me</h2><p>' + CV.years + '+ years shipping</p></div>' +
+      '<button class="card card-link r reveal" data-go="about"><div class="quick"><span class="avatar sm">' + CV.initials + '</span><span class="t"><b>Flutter developer at heart</b><span>From first widget to Play Store release</span></span><span class="go">' + I.chev + '</span></div></button>' +
+      '<div class="section-head reveal"><h2>Apps on Google Play</h2><button class="more r" data-go="work">All work ' + I.chev + '</button></div>' +
+      apps.map(p => '<div class="reveal">' + projectRow(p) + '</div>').join("") +
+      '<div class="section-head reveal"><h2>Explore</h2></div>' +
+      '<div class="card reveal">' +
+        '<button class="quick r" data-go="experience"><span class="icon-squircle">' + I.work + '</span><span class="t"><b>Experience</b><span>NTG Clarity · Freelance</span></span><span class="go">' + I.chev + '</span></button>' +
+        '<button class="quick r" data-go="education"><span class="icon-squircle">' + I.cap + '</span><span class="t"><b>Education & certifications</b><span>LLB · CS50 · AI Fluency</span></span><span class="go">' + I.chev + '</span></button>' +
+        '<button class="quick r" data-go="contact"><span class="icon-squircle">' + I.send + '</span><span class="t"><b>Say hello</b><span>Email, phone, GitHub and the apps</span></span><span class="go">' + I.chev + '</span></button>' +
+      '</div>' +
+      seedCard() +
+      '</section>';
+  },
+  work() {
+    const apps = CV.projects.filter(p => badgeOf(p, "play"));
+    const web = CV.projects.filter(p => !badgeOf(p, "play"));
+    return '<section class="screen tab" data-screen="work" aria-label="Work">' +
+      '<div class="section-head reveal"><h2>Apps on Google Play</h2><p>' + apps.length + ' shipped · production</p></div>' +
+      apps.map(p => '<div class="reveal">' + projectCard(p) + '</div>').join("") +
+      (web.length ? '<div class="section-head reveal"><h2>Web</h2><p>Angular · open source</p></div>' + web.map(p => '<div class="reveal">' + projectCard(p) + '</div>').join("") : "") +
+      '<div class="section-head reveal"><h2>Experience</h2><button class="more r" data-go="experience">Full timeline ' + I.chev + '</button></div>' +
+      timeline(false) +
+      '<div class="section-head reveal"><h2>Education & Certifications</h2><button class="more r" data-go="education">All ' + I.chev + '</button></div>' +
+      '<div class="card reveal">' +
+        '<div class="edu-row"><span class="icon-squircle">' + I.cap + '</span><div class="e"><b>' + CV.education.degree.title + '</b><span>' + CV.education.degree.org + '</span></div></div>' +
+        CV.education.certs.slice(0, 2).map(c => '<div class="edu-row"><span class="icon-squircle">' + I.medal + '</span><div class="e"><b>' + c.title + '</b><span>' + c.org + '</span></div></div>').join("") +
+      '</div>' +
+      '</section>';
+  },
+  skills() {
+    return '<section class="screen tab" data-screen="skills" aria-label="Skills">' +
+      '<p class="reveal" style="font-size:15px;line-height:1.6;color:var(--text-2);margin-top:6px">The stack I ship with — everything here has reached production.</p>' +
+      '<div class="card card-pad skill-group reveal" style="margin-top:18px"><div class="sg-head"><span class="icon-squircle">' + I.spark + '</span><div><h3>Top skills</h3><p>The short version, for skimmers</p></div></div><div class="chip-row">' + CV.topSkills.map(s => '<span class="chip accent">' + s + '</span>').join("") + '</div></div>' +
+      CV.skills.map(g =>
+        '<div class="card card-pad skill-group reveal"><div class="sg-head"><span class="icon-squircle">' + (I[g.icon] || I.code) + '</span><div><h3>' + g.group + '</h3><p>' + g.blurb + '</p></div></div>' +
+        '<div class="chip-row">' + g.items.map(s => '<span class="chip">' + s + '</span>').join("") + '</div></div>').join("") +
+      '<div class="section-head reveal"><h2>How I work</h2></div>' +
+      '<div class="card card-pad reveal" style="margin-bottom:14px"><ul class="phi">' + CV.philosophy.map(p => '<li>' + I.check + '<span>' + p + '</span></li>').join("") + '</ul></div>' +
+      '</section>';
+  },
+  contact() {
+    const apps = CV.projects.filter(p => badgeOf(p, "play"));
+    return '<section class="screen tab" data-screen="contact" aria-label="Contact">' +
+      '<div class="avail-card reveal" style="margin-top:6px"><span class="pill-dot"></span><div class="a"><b>Open to new opportunities</b><span>' + CV.availability + '</span></div></div>' +
+      '<div class="section-head reveal"><h2>Direct</h2></div>' +
+      '<div class="card reveal">' +
+        '<div class="crow"><span class="icon-squircle">' + I.mail + '</span><div class="info"><b class="wrap">' + CV.email.replace("@", "@<wbr>") + '</b><span>Email — the best way to reach me</span></div><div class="act">' +
+          '<a class="mini-btn r" href="mailto:' + CV.email + '" aria-label="Write an email to ' + CV.email + '">' + I.mail + '</a>' +
+          '<button class="mini-btn r" data-copy="' + CV.email + '" data-msg="Email copied to clipboard" aria-label="Copy email address">' + I.copy + '</button></div></div>' +
+        '<div class="crow"><span class="icon-squircle">' + I.phone + '</span><div class="info"><b class="clip">' + CV.phone + '</b><span>Phone / WhatsApp</span></div><div class="act">' +
+          '<a class="mini-btn r" href="tel:' + CV.phoneRaw + '" aria-label="Call ' + CV.phone + '">' + I.phone + '</a>' +
+          '<button class="mini-btn r" data-copy="' + CV.phone + '" data-msg="Phone copied to clipboard" aria-label="Copy phone number">' + I.copy + '</button></div></div>' +
+        '<div class="crow"><span class="icon-squircle">' + I.pin + '</span><div class="info"><b class="clip">' + CV.location + '</b><span>Location</span></div></div>' +
+      '</div>' +
+      '<div class="section-head reveal"><h2>Links</h2></div>' +
+      '<div class="card reveal">' +
+        '<a class="crow r" href="' + CV.links.github + '" target="_blank" rel="noopener" aria-label="GitHub profile (opens in a new tab)"><span class="icon-squircle" style="color:#fff;background:#24292f">' + I.github + '</span><div class="info"><b class="clip">GitHub · Goudaomar1</b><span>Code and projects</span></div><span class="go">' + I.arrow + '</span></a>' +
+        apps.map(p => '<a class="crow r" href="' + badgeOf(p, "play").url + '" target="_blank" rel="noopener" aria-label="' + p.name + ' on Google Play (opens in a new tab)"><span class="icon-squircle">' + I.play + '</span><div class="info"><b class="clip">' + p.name + ' on Google Play</b><span>' + p.kicker + ' · ' + p.metric + ' ' + p.metricLabel + '</span></div><span class="go">' + I.arrow + '</span></a>').join("") +
+        '<a class="crow r" href="' + CV.links.badge + '" target="_blank" rel="noopener" aria-label="AI Fluency badge — verify (opens in a new tab)"><span class="icon-squircle">' + I.medal + '</span><div class="info"><b class="clip">AI Fluency badge</b><span>Anthropic · Claude Academy — verify</span></div><span class="go">' + I.arrow + '</span></a>' +
+      '</div>' +
+      '<div class="reveal" style="display:flex;flex-direction:column;gap:10px;margin-top:22px">' +
+        '<a class="btn primary full r" href="mailto:' + CV.email + '">' + I.mail + ' Say hello</a>' +
+        pdfBtn() +
+      '</div>' +
+      '</section>';
+  },
+  about() {
+    return '<section class="screen" data-screen="about" aria-label="About me">' +
+      '<div class="hero" style="margin-top:4px">' +
+        '<div class="row"><span class="avatar lg">' + CV.initials + '</span><div style="min-width:0"><h1 style="font-size:25px;letter-spacing:-.04em;line-height:1.1">' + CV.name + '</h1><p class="role" style="margin-top:5px;font-size:13.5px"><span class="pill-dot"></span>' + CV.title + ' · ' + CV.platform + '</p></div></div>' +
+        '<p class="about-quote reveal" style="margin-top:20px">' + hl(CV.profile, CV.profileHL) + '</p>' +
+      '</div>' +
+      '<div class="section-head reveal"><h2>Quick facts</h2></div>' +
+      '<div class="card reveal">' +
+        '<div class="crow"><span class="icon-squircle">' + I.pin + '</span><div class="info"><b>' + CV.location + '</b><span>Location · open to remote</span></div></div>' +
+        '<div class="crow"><span class="icon-squircle">' + I.growth + '</span><div class="info"><b>' + CV.years + '+ years</b><span>Production Flutter experience at NTG Clarity</span></div></div>' +
+        '<div class="crow"><span class="icon-squircle">' + I.layers + '</span><div class="info"><b>Flutter · Dart · BLoC / Riverpod</b><span>Core stack · REST, Firebase Auth, push</span></div></div>' +
+        '<div class="crow"><span class="icon-squircle">' + I.play + '</span><div class="info"><b>Elme · Aura · Salaty</b><span>Apps live on Google Play</span></div></div>' +
+        '<div class="crow"><span class="icon-squircle">' + I.mail + '</span><div class="info"><b>' + CV.email + '</b><span>Email</span></div></div>' +
+      '</div>' +
+      '<div class="reveal" style="display:flex;flex-direction:column;gap:10px;margin-top:22px">' +
+        '<button class="btn primary full r" data-go="contact">' + I.send + ' Get in touch</button>' +
+        pdfBtn() +
+      '</div>' +
+      '</section>';
+  },
+  experience() {
+    return '<section class="screen" data-screen="experience" aria-label="Experience">' +
+      timeline(true, 'style="margin-top:8px"') +
+      '<div class="card card-pad reveal" style="margin-top:6px"><p style="font-size:13px;color:var(--text-3);font-weight:600;line-height:1.6">Three Android apps shipped to Google Play at NTG Clarity, used by enterprise employees and 50k+ consumers — each one carrying the automated tests and release builds I produced.</p></div>' +
+      '</section>';
+  },
+  education() {
+    return '<section class="screen" data-screen="education" aria-label="Education and certifications">' +
+      '<div class="card reveal" style="margin-top:8px"><div class="edu-row"><span class="icon-squircle">' + I.cap + '</span><div class="e"><b>' + CV.education.degree.title + '</b><span>' + CV.education.degree.org + '</span><p>' + CV.education.degree.note + '</p></div></div></div>' +
+      '<div class="section-head reveal"><h2>Certifications</h2></div>' +
+      '<div class="card reveal">' + CV.education.certs.map(c =>
+        c.url
+          ? '<a class="cert r" href="' + c.url + '" target="_blank" rel="noopener" aria-label="' + c.title + ' — ' + (c.cta || "open") + ' (opens in a new tab)"><span class="ic">' + I.medal + '</span><div class="e"><b>' + c.title + '</b><span>' + c.org + '</span></div><span class="go">' + I.arrow + '</span></a>'
+          : '<div class="cert"><span class="ic">' + I.medal + '</span><div class="e"><b>' + c.title + '</b><span>' + c.org + '</span></div></div>').join("") + '</div>' +
+      '<div class="card card-pad reveal" style="margin-top:16px"><p style="font-size:13px;color:var(--text-3);font-weight:600;line-height:1.6">C1 English — I write docs, review code and talk to clients in English every day.</p></div>' +
+      '</section>';
+  },
+  project(p) {
+    const play = badgeOf(p, "play"), gh = badgeOf(p, "github");
+    const mailto = "mailto:" + CV.email + "?subject=" + encodeURIComponent("About " + p.name);
+    const primary = play
+      ? '<a class="btn primary r" style="flex:1" href="' + play.url + '" target="_blank" rel="noopener">' + I.play + ' Google Play</a>'
+      : gh ? '<a class="btn primary r" style="flex:1" href="' + gh.url + '" target="_blank" rel="noopener">' + I.github + ' View code</a>' : "";
+    return '<section class="screen" data-screen="project-' + p.id + '" aria-label="' + p.name + '">' +
+      '<div class="p-hero reveal"' + hueAttr(p) + '><span class="glyph" aria-hidden="true">' + p.name.charAt(0) + '</span>' +
+        '<p class="kick">' + p.kicker + '</p><h2>' + p.name + '</h2>' +
+        '<p class="one">' + I.check + '<span>' + p.one + '</span></p>' +
+        (p.client ? '<p class="client">' + p.client + '</p>' : "") +
+        '<div class="badges">' + badgesHTML(p) + '</div></div>' +
+      (p.metric ? '<div class="p-sec reveal"><h3>' + I.growth + ' Impact</h3><div class="p-result"><b>' + p.metric + '</b><span>' + p.metricLabel + (p.resultNote ? ' · ' + p.resultNote : '') + '</span></div></div>' : "") +
+      '<div class="p-sec reveal"><h3>' + I.check + ' What I built</h3><ul class="hl">' + p.highlights.map(h => '<li>' + h + '</li>').join("") + '</ul></div>' +
+      '<div class="p-sec reveal"><h3>' + I.bulb + ' Problem</h3><p>' + p.problem + '</p></div>' +
+      '<div class="p-sec reveal"><h3>' + I.route + ' Approach</h3><p>' + p.approach + '</p></div>' +
+      (p.award ? '<div class="p-sec reveal"><h3>' + I.medal + ' Recognition</h3><div class="p-award"><span class="ic">' + I.medal + '</span><div><b>Certificate of Thanks</b><span>' + p.award + '</span></div></div></div>' : "") +
+      '<div class="p-sec reveal"><h3>' + I.layers + ' Stack</h3><div class="chip-row">' + p.stack.map(s => '<span class="chip accent">' + s + '</span>').join("") + '</div></div>' +
+      '<div class="reveal" style="margin-top:22px;display:flex;gap:10px">' + primary +
+        '<a class="btn secondary r" style="flex:1" href="' + mailto + '">' + I.send + ' Ask me</a></div>' +
+      '</section>';
+  }
+};
+
+/* ============================================================
+   COMMAND PALETTE — Cmd/Ctrl+K, fuzzy, keyboard-first
+   ============================================================ */
+const PaletteUI = {
+  open: false, items: [], sel: -1,
+  defs: () => [
+    { l: "Home", h: "Go", run: () => Nav.toTab("home") },
+    { l: "About me", h: "Screen", run: () => Nav.push("about") },
+    { l: "Work", h: "Go", run: () => Nav.toTab("work") },
+    ...CV.projects.map(p => ({ l: p.name + " — " + p.kicker, h: "Project", run: () => Nav.push("project-" + p.id) })),
+    { l: "Skills", h: "Go", run: () => Nav.toTab("skills") },
+    { l: "Contact", h: "Go", run: () => Nav.toTab("contact") },
+    { l: "Experience", h: "Screen", run: () => Nav.push("experience") },
+    { l: "Education & certifications", h: "Screen", run: () => Nav.push("education") },
+    { l: "Copy email", h: "Action", run: () => copyText(CV.email, "Email copied to clipboard") },
+    { l: "Copy phone number", h: "Action", run: () => copyText(CV.phone, "Phone copied to clipboard") },
+    { l: "Print / Save as PDF", h: "Action", run: () => window.print() },
+    { l: "Toggle dark mode", h: "Action", run: () => Theme.toggle() },
+    { l: "Toggle click sound", h: "Action", run: () => Feel.toggle() },
+    { l: "Open GitHub profile", h: "Link", run: () => openExternal(CV.links.github, "GitHub profile") }
+  ],
+  fuzzy(q, s) {
+    q = q.toLowerCase(); s = s.toLowerCase();
+    let i = 0, score = 0, first = -1;
+    for (const ch of q) {
+      const j = s.indexOf(ch, i);
+      if (j < 0) return -1;
+      if (first < 0) first = j;
+      score += j === i ? 3 : (j === i + 1 ? 2 : 1);
+      i = j + 1;
+    }
+    return score - (first > 0 ? 1 : 0);
+  },
+  openPal() {
+    this.open = true; this.sel = -1;
+    const pal = document.getElementById("palette");
+    pal.hidden = false;
+    this.items = this.defs();
+    const inp = document.getElementById("paletteInput");
+    this._h = () => this.render();
+    inp.addEventListener("input", this._h);
+    inp.value = ""; this.render();
+    setTimeout(() => inp.focus(), 30);
+  },
+  close() {
+    this.open = false;
+    document.getElementById("palette").hidden = true;
+    const inp = document.getElementById("paletteInput");
+    if (this._h) { inp.removeEventListener("input", this._h); this._h = null; }
+  },
+  render() {
+    const q = document.getElementById("paletteInput").value.trim();
+    const list = document.getElementById("paletteList");
+    const scored = this.items.map((it, i) => ({ it, i, s: q ? this.fuzzy(q, it.l) : 0 }))
+      .filter(x => x.s >= 0)
+      .sort((a, b) => b.s - a.s || a.i - b.i);
+    if (!scored.length) { list.innerHTML = '<li class="palette-empty">Nothing matches “' + q.replace(/</g, "&lt;") + '”</li>'; this.sel = -1; return; }
+    list.innerHTML = scored.map((x, idx) =>
+      '<li><button class="palette-item r" role="option" aria-selected="' + (idx === this.sel) + '" data-i="' + idx + '">' +
+      '<span class="ic">' + I.spark + '</span><span><b>' + x.it.l + '</b><span>' + x.it.h + '</span></span>' +
+      '<span class="hint">↵</span></button></li>').join("");
+    this._data = scored;
+    this.highlight();
+  },
+  highlight() {
+    this.sel = Math.max(0, Math.min(this.sel, this._data.length - 1));
+    const list = document.getElementById("paletteList");
+    list.querySelectorAll(".palette-item").forEach((el, i) => {
+      el.classList.toggle("hover", i === this.sel);
+      el.setAttribute("aria-selected", i === this.sel ? "true" : "false");
+    });
+    const cur = list.querySelector('.palette-item[aria-selected="true"]');
+    if (cur) cur.scrollIntoView({ block: "nearest" });
+  },
+  runSel() {
+    if (!this._data || this.sel < 0 || !this._data[this.sel]) return;
+    const item = this._data[this.sel].it;
+    this.close(); item.run();
+  }
+};
+
+/* ============================================================
+   PRINT + ATS — recruiter-ready A4 sheet and plain-text résumé
+   ============================================================ */
+function buildPrint() {
+  const a = (url, label) => '<a href="' + url + '">' + (label || url) + '</a>';
+  const storeUrl = p => { const b = badgeOf(p, "play") || badgeOf(p, "github"); return b ? b.url : ""; };
+  const h2 = t => '<h2>' + t + '</h2>';
+  const foot = (n, total) => '<div class="ps-foot"><span>' + CV.name + ' · ' + CV.title + ' · ' + CV.phone + ' · ' + CV.email + '</span><span>Page ' + n + ' of ' + total + '</span></div>';
+  const head = '<div class="ps-head"><h1>' + CV.name + '</h1><p class="ps-title">' + CV.title + ' | ' + CV.platform + '</p>' +
+    '<p class="ps-contact">' + CV.location + ' · ' + CV.phone + ' · ' + CV.email + ' · ' + a(CV.links.github) + '</p></div>';
+  const profile = '<section class="ps-sec">' + h2('Profile') + '<p>' + CV.profile + '</p></section>';
+  const skills = '<section class="ps-sec">' + h2('Top skills') + '<div class="ps-grid">' +
+    CV.skills.map(g => '<div class="ps-skills"><b>' + g.group + ':</b> ' + g.items.join(" · ") + '</div>').join("") + '</div></section>';
+  // experience = one block per entry / app, so page breaks fall between blocks
+  const blocks = [];
+  CV.experience.forEach(x => {
+    blocks.push('<div class="ps-item"><b>' + x.role + ' — ' + x.company + '</b> <span class="ps-meta">· ' + x.location + ' · ' + x.period + '</span>' +
+      (x.summary ? '<p>' + x.summary + '</p>' : "") +
+      '<ul class="ps-bullets">' + x.bullets.map(b => '<li>' + b + '</li>').join("") + '</ul></div>');
+    (x.apps || []).forEach(id => {
+      const p = byId(id); if (!p) return;
+      const u = storeUrl(p);
+      blocks.push('<div class="ps-app"><b>' + p.name + ' — ' + p.kicker + '</b> <span class="ps-meta">· ' + p.client + ' · ' + p.metric + ' ' + p.metricLabel + '</span>' +
+        (u ? '<br><span class="ps-url">' + a(u) + '</span>' : "") +
+        '<ul class="ps-bullets">' + p.highlights.map(h => '<li>' + h + '</li>').join("") + '</ul></div>');
+    });
+  });
+  const web = CV.projects.filter(p => !badgeOf(p, "play"));
+  if (web.length) blocks.push('<div class="ps-item"><b>Selected web project</b> — ' + web.map(p => p.name + ' (' + p.kicker + ') ' + a(storeUrl(p))).join("; ") + '</div>');
+  const edu = '<section class="ps-sec">' + h2('Education & Certifications') +
+    '<div class="ps-item"><b>' + CV.education.degree.title + '</b> <span class="ps-meta">— ' + CV.education.degree.org + '</span></div>' +
+    CV.education.certs.map(c => '<div class="ps-item ps-cert"><b>' + c.title + '</b> <span class="ps-meta">— ' + c.org + (c.url ? ' · ' + a(c.url) : '') + '</span></div>').join("") +
+    '</section>';
+  // page 1: header, profile, skills, NTG Clarity entry + Elme · page 2: Aura, Salaty, freelance, web, education
+  // (if a page's content ever grows past the sheet it simply flows onto the next one — nothing is clipped)
+  const splitAt = Math.min(2, blocks.length);
+  document.getElementById("printSheet").innerHTML =
+    '<div class="ps-page">' + head + profile + skills + '<section class="ps-sec">' + h2('Experience') + blocks.slice(0, splitAt).join("") + '</section>' + foot(1, 2) + '</div>' +
+    '<div class="ps-page">' + '<section class="ps-sec" style="margin-top:0">' + h2('Experience (continued)') + blocks.slice(splitAt).join("") + '</section>' + edu + foot(2, 2) + '</div>';
+}
+function buildATS() {
+  const lines = [];
+  lines.push(CV.name, CV.title + " | " + CV.platform, CV.location + " | " + CV.phone + " | " + CV.email + " | " + CV.links.github, "");
+  lines.push("PROFILE", CV.profile, "");
+  lines.push("TOP SKILLS", CV.topSkills.join(", "), "");
+  lines.push("SKILLS");
+  CV.skills.forEach(g => lines.push(g.group + ": " + g.items.join(", ")));
+  lines.push("");
+  lines.push("EXPERIENCE");
+  CV.experience.forEach(x => {
+    lines.push(x.role + " - " + x.company + " (" + x.period + ", " + x.location + ")");
+    if (x.summary) lines.push("  " + x.summary);
+    x.bullets.forEach(b => lines.push("  - " + stripHTML(b)));
+    (x.apps || []).forEach(id => {
+      const p = byId(id); if (!p) return;
+      const b = badgeOf(p, "play");
+      lines.push("  * " + p.name + " - " + p.kicker + " (" + p.client + "; " + p.metric + " " + p.metricLabel + ")" + (b ? " - " + b.url : ""));
+      p.highlights.forEach(h => lines.push("      - " + h));
+    });
+    lines.push("");
+  });
+  const web = CV.projects.filter(p => !badgeOf(p, "play"));
+  if (web.length) { lines.push("WEB PROJECTS"); web.forEach(p => { const b = badgeOf(p, "github"); lines.push(p.name + " - " + p.kicker + (b ? " - " + b.url : "")); p.highlights.forEach(h => lines.push("  - " + h)); }); lines.push(""); }
+  lines.push("EDUCATION & CERTIFICATIONS", CV.education.degree.title + " - " + CV.education.degree.org);
+  CV.education.certs.forEach(c => lines.push(c.title + " - " + c.org + (c.url ? " - " + c.url : "")));
+  document.getElementById("atsText").textContent = lines.join("\n");
+}
+
+/* ============================================================
+   BOOT — splash draw, session-skip, then init the app
+   ============================================================ */
+function bootSplash() {
+  const splash = document.getElementById("splash");
+  let skip = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  try { skip = skip || sessionStorage.getItem("cv_splash") === "1"; } catch (e) { }
+  if (skip) { splash.remove(); document.getElementById("app").classList.add("on"); return; }
+  setTimeout(() => {
+    splash.classList.add("out");
+    setTimeout(() => { splash.remove(); document.getElementById("app").classList.add("on"); }, 520);
+    try { sessionStorage.setItem("cv_splash", "1"); } catch (e) { }
+  }, 1350);
+}
+
+/* ============================================================
+   BINDINGS + INIT
+   ============================================================ */
+function bind() {
+  // bottom nav
+  const nav = document.getElementById("bottomnav");
+  nav.innerHTML = '<span class="nav-indicator" id="navIndicator" aria-hidden="true"></span>' +
+    TABS.map(t => '<button class="nav-item r" data-tab="' + t.id + '" aria-label="' + t.label + '">' + t.icon + '<span>' + t.label + '</span></button>').join("");
+  nav.addEventListener("click", e => { const b = e.target.closest(".nav-item"); if (b) Nav.toTab(b.dataset.tab); });
+  // top bar
+  document.getElementById("backBtn").innerHTML = I.back;
+  document.getElementById("backBtn").addEventListener("click", () => Nav.back());
+  document.getElementById("themeBtn").addEventListener("click", () => Theme.toggle());
+  document.getElementById("soundBtn").addEventListener("click", () => Feel.toggle());
+  // FAB
+  const fab = document.getElementById("fab");
+  fab.innerHTML = I.send + "<span>Hire me</span>";
+  fab.addEventListener("click", () => Nav.toTab("contact"));
+  // "Save as PDF" → the browser's print dialog (identical to Ctrl+P), which offers "Save as PDF"
+  document.addEventListener("click", e => {
+    if (!e.target.closest("[data-print]")) return;
+    e.preventDefault();
+    try { window.print(); } catch (err) { }
+    if (isEmbedded()) snackbar("If no dialog opened, press Ctrl+P (⌘P on Mac) and choose “Save as PDF”", 4500);
+  });
+  // skip link — focus content without touching the history stack
+  const skip = document.querySelector(".skip");
+  if (skip) skip.addEventListener("click", e => {
+    e.preventDefault();
+    const host = document.getElementById("screens"); host.focus({ preventScroll: true });
+    const scr = document.querySelector(".screen.active"); if (scr) scr.scrollTo({ top: 0 });
+  });
+  // global click delegation: seed, copy, project cards, data-go
+  document.addEventListener("click", e => {
+    if (e.target.closest("a")) return; // real links (store badges, GitHub, mailto…) keep their default behaviour
+    const reset = e.target.closest("#seedReset");
+    if (reset) { Palette.apply("#0A84FF"); snackbar("Seed reset to blue"); return; }
+    const sw = e.target.closest("[data-seed]");
+    if (sw) { Palette.apply(sw.dataset.seed); snackbar("Theme re-toned"); return; }
+    const cp = e.target.closest("[data-copy]");
+    if (cp) { copyText(cp.dataset.copy, cp.dataset.msg); return; }
+    const pp = e.target.closest("[data-project]");
+    if (pp) { openProject(pp.dataset.project, pp.closest(".pcard") || pp); return; }
+    const go = e.target.closest("[data-go]");
+    if (go) {
+      const v = go.dataset.go;
+      if (ROOTS.indexOf(v) > -1) Nav.toTab(v); else Nav.push(v);
+    }
+  });
+  // custom seed colour — apply on every change (the old code only read the value on click)
+  document.addEventListener("input", e => {
+    const cc = e.target.closest && e.target.closest("#seedColor");
+    if (cc) Palette.apply(cc.value);
+  });
+  // palette
+  document.addEventListener("keydown", e => {
+    if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
+      e.preventDefault();
+      PaletteUI.open ? PaletteUI.close() : PaletteUI.openPal();
+      return;
+    }
+    if (PaletteUI.open) {
+      if (e.key === "Escape") { e.preventDefault(); PaletteUI.close(); }
+      else if (e.key === "ArrowDown") { e.preventDefault(); PaletteUI.sel++; PaletteUI.highlight(); }
+      else if (e.key === "ArrowUp") { e.preventDefault(); PaletteUI.sel--; PaletteUI.highlight(); }
+      else if (e.key === "Enter") { e.preventDefault(); PaletteUI.runSel(); }
+      return;
+    }
+    if (e.key === "Escape" && Sheet.open) { Sheet.close(); return; }
+    if (e.key === "Escape" && Nav.stack.length > 1) Nav.back();
+  });
+  document.getElementById("paletteList").addEventListener("click", e => {
+    const b = e.target.closest(".palette-item");
+    if (!b) return;
+    PaletteUI.sel = parseInt(b.dataset.i, 10);
+    PaletteUI.runSel();
+  });
+  document.querySelectorAll("[data-close]").forEach(el => el.addEventListener("click", () => PaletteUI.close()));
+  bindLinkFallbacks();
+  // history
+  window.addEventListener("popstate", e => Nav.onPopState(e));
+}
+function init() {
+  Palette.cur = "#0A84FF";
+  try { const saved = localStorage.getItem("cv_seed"); if (saved) Palette.cur = saved; } catch (e) { }
+  Palette.apply(Palette.cur);
+  Theme.init();
+  Feel.init();
+  updateSoundBtn();
+  // static name spots follow the CV object so there is one source of truth
+  const sn = document.querySelector(".splash-name"); if (sn) sn.textContent = CV.name;
+  const ss = document.querySelector(".splash-sub"); if (ss) ss.textContent = CV.title + " · " + CV.platform;
+  const sk = document.querySelector(".side-kicker"); if (sk) sk.textContent = CV.title + " · " + CV.platform;
+  const snm = document.querySelector(".side-name"); if (snm) snm.innerHTML = CV.firstName + "<br>" + CV.middleName + "<br>" + CV.lastName;
+  const sa = document.querySelector(".side-avail span:last-child"); if (sa) sa.textContent = CV.location + " · open to remote";
+  document.title = CV.name + " — " + CV.title + " (" + CV.platform + ") · Interactive CV";
+  const screens = document.getElementById("screens");
+  screens.innerHTML = [Render.home(), Render.work(), Render.skills(), Render.contact(), Render.about(), Render.experience(), Render.education()]
+    .concat(CV.projects.map(p => Render.project(p))).join("");
+  document.querySelectorAll(".screen").forEach(scr => wireScroll(scr));
+  wireReveals(); wireStats();
+  buildPrint(); buildATS();
+  bind();
+  // initial route — a shared hash like #salaty or #about opens straight on that screen
+  const initial = Nav.fromHash();
+  if (initial) Nav.stack = initial;
+  Nav.applyScreen(Nav.top(), "replace");
+  Nav.replaceState(Nav.stack);
+  Palette.syncUI();
+  Nav.chrome();
+  bootSplash();
+}
+if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init); else init();
+</script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"1954b47c125f43f8b4338b3c4f804e4f","spa":2}' crossorigin="anonymous"></script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a63b0d66595c5368',t:'MTc5NjIyMjA2NQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a63b0d66595c5368',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
